@@ -42,11 +42,17 @@ def _collection() -> Collection:
 
 
 def cards_info(col: Collection) -> list[dict]:
-    """Card state shaped like AnkiConnect's cardsInfo, read from the collection."""
+    """Card state shaped like AnkiConnect's cardsInfo, read from the collection.
+
+    Only the word card (ord 0) is considered: notes may also carry a dormant
+    sentence card, and that must not overwrite the word's state.
+    """
     leech = set(col.find_cards(_deck("tag:leech")))
     out: list[dict] = []
     for cid in col.find_cards(_deck()):
         card = col.get_card(cid)
+        if card.ord != 0:
+            continue
         note = card.note()
         out.append(
             {
@@ -221,7 +227,7 @@ def build_review() -> dict:
             "due_now": len(col.find_cards(_deck("is:due"))),
             "due_tomorrow": len(col.find_cards(_deck("prop:due=1"))),
             "due_7d": len(col.find_cards(_deck("prop:due<=7"))),
-            "total_cards": len(col.find_cards(_deck())),
+            "total_cards": len([c for c in col.find_cards(_deck()) if col.get_card(c).ord == 0]),
         }
     finally:
         col.close()
