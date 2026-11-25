@@ -133,6 +133,117 @@ function computeStreak(byDay) {
 
 const fmtDate = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 
+// ---- sync panel: one vocabulary, two maps. Nothing else names a stage. ----
+const SYNC_ORDER = ["pull", "fetch", "gen", "add", "push", "build", "deploy"];
+const SYNC_LABELS = {
+  pull: "pull review progress from AnkiWeb",
+  fetch: "fetch tagged words from LingQ",
+  gen: "write the cards (AI)",
+  add: "add to Anki + fetch audio/images",
+  push: "push new cards to AnkiWeb",
+  build: "rebuild the dashboard data",
+  deploy: "deploy to Vercel",
+};
+const SYNC_HEAD = {
+  pull: "Pulling review progress from AnkiWeb",
+  fetch: "Fetching tagged words from LingQ",
+  gen: "Writing the cards",
+  add: "Adding to Anki, fetching audio and images",
+  push: "Pushing new cards to AnkiWeb",
+  build: "Rebuilding the dashboard data",
+  deploy: "Deploying to Vercel",
+};
+const STATE_CLASS = { pending: "waiting", running: "running", done: "done", skipped: "skipped", error: "failed" };
+const STATE_WORD = { pending: "waiting", running: "running", done: "done", skipped: "skipped", error: "failed" };
+
+function fmtClock(sec) {
+  const total = Math.max(0, Math.floor(sec || 0));
+  const h = Math.floor(total / 3600);
+  const m = Math.floor((total % 3600) / 60);
+  const s = total % 60;
+  if (h) return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  return `${m}:${String(s).padStart(2, "0")}`;
+}
+
+function fmtDur(sec) {
+  const total = Math.max(0, Math.floor(sec || 0));
+  if (total < 60) return `${total}s`;
+  const m = Math.floor(total / 60);
+  const s = total % 60;
+  return s ? `${m}m ${String(s).padStart(2, "0")}s` : `${m}m`;
+}
+
+function relAgo(iso) {
+  if (!iso) return null;
+  const delta = (Date.now() - Date.parse(iso)) / 1000;
+  if (delta < 45) return "just now";
+  if (delta < 3600) return `${Math.max(1, Math.round(delta / 60))} minutes ago`;
+  if (delta < 86400) {
+    const h = Math.round(delta / 3600);
+    return h === 1 ? "1 hour ago" : `${h} hours ago`;
+  }
+  const days = Math.round(delta / 86400);
+  return days === 1 ? "1 day ago" : `${days} days ago`;
+}
+
+// Own interval so the 1-second tick never re-renders the 2000-cell grid.
+// Seeded from the server's elapsed_seconds + `now`; frozen whenever the data
+// stops, because a clock that keeps counting on no data is the lie being removed.
+function Elapsed({ seconds, since, frozen, className, prefix, format }) {
+  const [nowMs, setNowMs] = useState(() => Date.now());
+  useEffect(() => {
+    setNowMs(Date.now());
+    if (frozen || seconds == null) return undefined;
+    const iv = setInterval(() => setNowMs(Date.now()), 1000);
+    return () => clearInterval(iv);
+  }, [frozen, seconds, since]);
+  if (seconds == null) return null;
+  const secs = seconds + (frozen ? 0 : Math.max(0, (nowMs - since) / 1000));
+  const shown = format === "dur" ? fmtDur(secs) : fmtClock(secs);
+  return (
+    <span className={className} role="timer" aria-label={`${Math.round(secs)} seconds elapsed`}>
+      {prefix ? `${prefix}${shown}` : shown}
+    </span>
+  );
+}
+
+function StepMark({ state }) {
+  const cls = STATE_CLASS[state] || "waiting";
+  return (
+    <svg className={`mark ${cls}`} viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none">
+      {cls === "done" && (
+        <path d="M3 8.5 L6.5 12 L13 4.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      )}
+      {cls === "running" && <circle cx="8" cy="8" r="5" fill="currentColor" />}
+      {cls === "waiting" && <circle cx="8" cy="8" r="5.5" stroke="currentColor" strokeWidth="1.5" />}
+      {cls === "skipped" && <path d="M3 8 H13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />}
+      {cls === "failed" && <path d="M5 5 L11 11 M11 5 L5 11" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />}
+    </svg>
+  );
+}
+
+function StageRow({ step, live, duration, showDetail }) {
+  const state = step.state || "pending";
+  const cls = STATE_CLASS[state] || "waiting";
+  return (
+    <li className={`syncstep ${cls}`}>
+      <StepMark state={state} />
+      <span className="t">{SYNC_LABELS[step.key]}</span>
+      <span className="d">
+        {cls === "running" && live && step.at ? (
+          <Elapsed seconds={0} since={Date.parse(step.at)} className="dclock" format="dur" />
+        ) : cls === "done" && duration != null ? (
+          fmtDur(duration)
+        ) : null}
+      </span>
+      {showDetail && step.detail && <span className="sub">{step.detail}</span>}
+      <span className="slive2">
+        {cls === "skipped" ? `skipped: ${step.detail || "not used"}` : STATE_WORD[state] || "waiting"}
+      </span>
+    </li>
+  );
+}
+
 function LeechMark({ className = "" }) {
   return (
     <svg
@@ -160,9 +271,20 @@ export default function App() {
   const [reloading, setReloading] = useState(false);
 
   const [syncOpen, setSyncOpen] = useState(false);
-  const [syncState, setSyncState] = useState("idle"); // idle | busy
-  const [syncStatus, setSyncStatus] = useState("");
-  const [syncError, setSyncError] = useState("");
+  const [syncTrackId, setSyncTrackId] = useState(null);
+  const [sync, setSync] = useState({
+    req: null,
+    worker: null,
+    last: null,
+    now: null,
+    posting: false,
+    cancelling: false,
+    lost: false,
+    error: "",
+    note: "",
+    noteErr: false,
+  });
+  const pillRef = useRef(null);
 
   const [levelState, setLevelState] = useState("idle"); // idle | loading | done | error
   const [levelResult, setLevelResult] = useState(null);
@@ -384,88 +506,281 @@ export default function App() {
   }, [words, allWords]);
 
   // ---- sync ----
-  const pollSync = useCallback((id) => {
-    const tick = () =>
-      fetch(`${SYNC_API}?poll=1`, { cache: "no-store", headers: { "x-sync-token": SYNC_TOKEN } })
-        .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http " + r.status))))
-        .then((d) => {
-          if (!d.request) return { finished: true };
-          if (d.request.status === "queued" || d.request.status === "running") {
-            return { finished: false };
-          }
-          return { finished: true, status: d.request.status, summary: d.request.summary || "" };
-        });
-    return tick().then((r) => {
-      if (r.finished) return r;
-      return new Promise((resolve, reject) => {
-        let tries = 0;
-        const iv = setInterval(async () => {
-          tries += 1;
-          try {
-            const t = await tick();
-            if (t.finished) {
-              clearInterval(iv);
-              resolve(t);
-            } else if (tries >= 400) {
-              // ~20 min. A sync that adds words has to fetch audio/images and
-              // push them to AnkiWeb, which can outlast any sane poll window —
-              // say so instead of pretending the run failed.
-              clearInterval(iv);
-              resolve({
-                status: "pending",
-                summary: "still running on kairi — the deck refreshes when it finishes",
-              });
-            }
-          } catch (err) {
-            clearInterval(iv);
-            reject(err);
-          }
-        }, 3000);
-      });
-    });
+  const getSync = useCallback(
+    (id) =>
+      fetch(`${SYNC_API}${id != null ? `?id=${id}` : ""}`, {
+        cache: "no-store",
+        headers: { "x-sync-token": SYNC_TOKEN },
+      }).then((r) => (r.ok ? r.json() : Promise.reject(new Error("http " + r.status)))),
+    [],
+  );
+
+  const applySnapshot = useCallback((d) => {
+    setSync((s) => ({
+      ...s,
+      req: d.request || null,
+      worker: d.worker || null,
+      last: d.last_finished || null,
+      now: d.now || null,
+      lost: false,
+    }));
   }, []);
 
+  // Follow one request by id, every 3 s, until it is terminal. `?poll=1` is
+  // gone: the page always asks about the same run the button started.
+  useEffect(() => {
+    if (syncTrackId == null) return undefined;
+    let stopped = false;
+    let fails = 0;
+    let timer;
+    const tick = () => {
+      getSync(syncTrackId)
+        .then((d) => {
+          if (stopped) return;
+          fails = 0;
+          applySnapshot(d);
+          const st = d.request && d.request.status;
+          if (!d.request || (st !== "queued" && st !== "running")) {
+            if (st === "done") load();
+            setSyncTrackId(null);
+            return;
+          }
+          timer = setTimeout(tick, 3000);
+        })
+        .catch(() => {
+          if (stopped) return;
+          fails += 1;
+          if (fails >= 2) setSync((s) => ({ ...s, lost: true }));
+          timer = setTimeout(tick, 3000);
+        });
+    };
+    tick();
+    return () => {
+      stopped = true;
+      clearTimeout(timer);
+    };
+  }, [syncTrackId, getSync, applySnapshot, load]);
+
+  // Opening the disclosure shows where the last run landed, and picks up an
+  // active one without a second tap.
+  useEffect(() => {
+    if (!syncOpen) return undefined;
+    let stopped = false;
+    getSync()
+      .then((d) => {
+        if (stopped) return;
+        applySnapshot(d);
+        if (d.request && (d.request.status === "queued" || d.request.status === "running")) {
+          setSyncTrackId(d.request.id);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      stopped = true;
+    };
+  }, [syncOpen, getSync, applySnapshot]);
+
   const runSync = useCallback(() => {
-    setSyncState("busy");
-    setSyncStatus("Requesting…");
-    setSyncError("");
+    setSync((s) => ({ ...s, posting: true, error: "", note: "", noteErr: false, lost: false }));
     fetch(SYNC_API, {
       method: "POST",
       headers: { "Content-Type": "application/json", "x-sync-token": SYNC_TOKEN },
       body: "{}",
     })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http " + r.status))))
-      .then(async (d) => {
-        if (d.ok && !d.queued) {
-          setSyncState("idle");
-          setSyncStatus("a sync is already running — waiting for it");
-          const r = await pollSync(d.request_id);
-          setSyncStatus(finishText(r));
-          if (r.status === "done") load();
-          return;
-        }
-        setSyncStatus("Syncing from LingQ…");
-        const r = await pollSync(d.request_id);
-        if (r.status !== undefined) {
-          setSyncStatus(finishText(r));
-          if (r.status === "done") load();
-        } else {
-          setSyncStatus("requested");
-        }
+      .then((d) => {
+        if (!d.ok) throw new Error(d.error || "could not start the sync");
+        setSync((s) => ({
+          ...s,
+          posting: false,
+          req: d.request || s.req,
+          note: d.deduped ? "a sync is already in progress — waiting for it" : "",
+          noteErr: false,
+        }));
+        setSyncTrackId(d.request_id);
       })
-      .catch((err) => {
-        setSyncError(String(err && err.message ? err.message : err));
-      })
-      .finally(() => {
-        setSyncState("idle");
-      });
-  }, [pollSync, load]);
+      .catch((err) =>
+        setSync((s) => ({
+          ...s,
+          posting: false,
+          error: String(err && err.message ? err.message : err),
+        })),
+      );
+  }, []);
 
-  function finishText(r) {
-    if (r.status === "done") return r.summary;
-    if (r.status === "error") return r.summary || "sync failed";
-    return r.summary || "sync finished";
+  const cancelSync = useCallback(() => {
+    const id = sync.req && sync.req.id;
+    if (!id) return;
+    setSync((s) => ({ ...s, cancelling: true, error: "", note: "", noteErr: false }));
+    fetch(SYNC_API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-sync-token": SYNC_TOKEN },
+      body: JSON.stringify({ kind: "cancel", id }),
+    })
+      .then((r) => r.json().then((b) => ({ status: r.status, b })))
+      .then(({ status, b }) => {
+        if (b.cancelled) {
+          setSync((s) => ({ ...s, cancelling: false }));
+          return getSync(id).then(applySnapshot);
+        }
+        if (status === 409) {
+          setSync((s) => ({
+            ...s,
+            cancelling: false,
+            note: "Too late — kairi already started it.",
+            noteErr: false,
+          }));
+          setSyncTrackId(id);
+          return null;
+        }
+        setSync((s) => ({ ...s, cancelling: false, note: b.error || "already finished", noteErr: false }));
+        return null;
+      })
+      .catch((err) =>
+        setSync((s) => ({
+          ...s,
+          cancelling: false,
+          error: String(err && err.message ? err.message : err),
+        })),
+      );
+  }, [sync.req, getSync, applySnapshot]);
+
+  // Kept for the leech clear: same call site, now polled by id.
+  const pollSync = useCallback(
+    (id) =>
+      new Promise((resolve, reject) => {
+        let tries = 0;
+        const tick = () => {
+          getSync(id)
+            .then((d) => {
+              const st = d.request && d.request.status;
+              if (!d.request || (st !== "queued" && st !== "running")) {
+                resolve({ status: st || null, summary: (d.request && d.request.summary) || "" });
+                return;
+              }
+              tries += 1;
+              if (tries > 240) {
+                resolve({ status: "pending", summary: "still running on kairi" });
+                return;
+              }
+              setTimeout(tick, 3000);
+            })
+            .catch(reject);
+        };
+        tick();
+      }),
+    [getSync],
+  );
+
+  // ---- derived sync view ----
+  const syncReq = sync.req;
+  const syncStatus = syncReq ? syncReq.status : null;
+  const isQueued = syncStatus === "queued";
+  const isRunning = syncStatus === "running";
+  const active = isQueued || isRunning;
+  const worker = sync.worker;
+  const offline = active && !!worker && worker.alive === false;
+  const steps = Array.isArray(syncReq && syncReq.steps) ? syncReq.steps : null;
+  const stepByKey = {};
+  if (steps) for (const st of steps) stepByKey[st.key] = st;
+  const runningStep = steps ? steps.find((st) => st.state === "running") : null;
+  const failedStep = steps ? steps.find((st) => st.state === "error") : null;
+  const elapsed = syncReq ? syncReq.elapsed_seconds : null;
+  const clockSeconds = syncReq ? (isQueued ? syncReq.queued_seconds : elapsed) : null;
+  const since = sync.now ? Date.parse(sync.now) : Date.now();
+  const frozen = sync.lost || (isRunning && offline);
+  const showSteps = steps != null && (isRunning || steps.some((st) => st.state !== "pending"));
+  const legacy = syncReq && !isQueued && steps == null;
+
+  let head = "";
+  let headErr = false;
+  if (sync.posting) {
+    head = "Asking kairi to start";
+  } else if (offline && isQueued) {
+    head = worker.last_seen
+      ? `kairi hasn't checked in for ${relAgo(worker.last_seen)} — this sync is queued, not running.`
+      : "kairi has never checked in — this sync is queued, not running.";
+    headErr = true;
+  } else if (offline && isRunning) {
+    head = `kairi stopped checking in for ${relAgo(worker.last_seen)} — the run is stuck at ${
+      runningStep ? SYNC_LABELS[runningStep.key] : "a stage"
+    }.`;
+    headErr = true;
+  } else if (isQueued) {
+    head = "Waiting for kairi to pick this up";
+  } else if (isRunning) {
+    head = runningStep ? SYNC_HEAD[runningStep.key] : "kairi picked this up";
+  } else if (syncStatus === "done") {
+    head = `Finished in ${fmtClock(elapsed)}`;
+  } else if (syncStatus === "error") {
+    head = `Failed: ${failedStep ? SYNC_LABELS[failedStep.key] : "the sync"}`;
+    headErr = true;
+  } else if (syncStatus === "cancelled") {
+    head = "Cancelled";
+  } else if (!syncReq) {
+    head = "No sync yet";
   }
+
+  const showClock = active && !(isQueued && offline);
+
+  let note = "";
+  let noteErr = false;
+  if (sync.error) {
+    note = sync.error;
+    noteErr = true;
+  } else if (sync.note) {
+    note = sync.note;
+    noteErr = sync.noteErr;
+  } else if (sync.lost) {
+    note = "Lost contact with the server. Times are from the last update.";
+  } else if (offline) {
+    note = "Restart hub-sync on kairi. The watchdog tries this on its own every two minutes.";
+  } else if (isQueued && syncReq.queued_seconds > 120) {
+    note = "kairi is up but busy with something else first.";
+  } else if (isRunning && runningStep && runningStep.key === "add" && elapsed > 600) {
+    note = "the slow stage — a real batch takes 10 minutes.";
+  } else if (legacy) {
+    note = "This run predates progress reporting — no stage detail.";
+  } else if (syncStatus === "done") {
+    note = syncReq.summary || "";
+  } else if (syncStatus === "error") {
+    note = syncReq.summary || "The worker did not say why.";
+    noteErr = true;
+  } else if (syncStatus === "cancelled") {
+    note = "Nothing was changed.";
+  }
+
+  const showRun = !sync.posting && !isQueued && !isRunning;
+  const showCancel = isQueued && !sync.posting;
+
+  const pillBusy = sync.posting || isRunning;
+  const pillCls = offline ? "err" : pillBusy ? "busy" : isQueued ? "queued" : "";
+
+  const liveText = sync.posting
+    ? "Asking kairi to start"
+    : offline
+      ? head
+    : isRunning && runningStep
+      ? `Stage ${SYNC_ORDER.indexOf(runningStep.key) + 1} of 7: ${SYNC_LABELS[runningStep.key]}`
+      : syncStatus === "done"
+        ? `Sync finished in ${fmtClock(elapsed)}`
+        : syncStatus === "error"
+          ? `Sync failed at ${failedStep ? SYNC_LABELS[failedStep.key] : "a stage"}`
+          : syncStatus === "cancelled"
+            ? "Cancelled. Nothing was changed."
+            : "";
+
+  const stepDuration = (key) => {
+    if (!steps) return null;
+    const i = steps.findIndex((st) => st.key === key);
+    if (i < 0) return null;
+    const st = steps[i];
+    if (!st.at || st.state !== "done") return null;
+    const next = steps.slice(i + 1).find((x) => x.at);
+    const endIso = next ? next.at : syncReq.finished_at;
+    if (!endIso) return null;
+    return Math.max(0, (Date.parse(endIso) - Date.parse(st.at)) / 1000);
+  };
 
   const clearLeech = useCallback(
     (term) => {
@@ -580,7 +895,7 @@ export default function App() {
         <div className="brand">
           My <em>Korean</em>
         </div>
-        <nav className="nav" aria-label="Sections">
+        <nav className="nav" aria-label="Sections" onClick={() => setSyncOpen(false)}>
           <a href="#overview">Overview</a>
           <a className="navlink" href="/shadow">Shadow</a>
           <a href="#grid">Grid</a>
@@ -593,23 +908,110 @@ export default function App() {
         <div className="syncwrap">
           <button
             type="button"
-            className={`syncbtn ${syncError ? "err" : ""} ${syncState === "busy" ? "busy" : ""}`}
+            ref={pillRef}
+            className={`syncbtn ${pillCls}`}
             onClick={() => setSyncOpen((v) => !v)}
             aria-haspopup="true"
             aria-expanded={syncOpen}
+            aria-controls="syncpanel"
           >
             <span className="syncdot" aria-hidden="true" />
-            {syncState === "busy" ? "Syncing…" : "Sync"}
+            {offline ? (
+              "kairi offline"
+            ) : sync.posting ? (
+              "Syncing…"
+            ) : pillBusy ? (
+              <Elapsed seconds={clockSeconds} since={since} frozen={frozen} prefix="Syncing " />
+            ) : isQueued ? (
+              "Queued"
+            ) : (
+              "Sync"
+            )}
           </button>
         </div>
         {syncOpen && (
-          <div className="syncpanel">
-            <p>Pull new words from your LingQ tagged list into Anki, then refresh this dashboard's data.</p>
-            <button className="mini" type="button" onClick={runSync} disabled={syncState === "busy"}>
-              {syncState === "busy" ? "Syncing…" : "Run sync now"}
-            </button>
-            {syncStatus && <div className="status">{syncStatus}</div>}
-            {syncError && <div className="status" style={{ color: "#ff6b9d" }}>{syncError}</div>}
+          <div
+            className="syncpanel"
+            id="syncpanel"
+            role="region"
+            aria-label="Sync"
+            onKeyDown={(e) => {
+              if (e.key === "Escape") {
+                setSyncOpen(false);
+                pillRef.current?.focus();
+              }
+            }}
+          >
+            {!syncReq && !sync.posting && (
+              <p className="synchelp">
+                Run one to pull new words from your LingQ tagged list into Anki.
+              </p>
+            )}
+
+            <div className="synchead">
+              <div className={`syncstate${headErr ? " err" : ""}`}>{head}</div>
+              {showClock && (
+                <Elapsed className="syncelapsed" seconds={clockSeconds} since={since} frozen={frozen} />
+              )}
+            </div>
+
+            {(showRun || showCancel) && (
+              <div className="syncacts">
+                {showRun && (
+                  <button className="spill go" type="button" onClick={runSync}>
+                    Run sync
+                  </button>
+                )}
+                {showCancel && (
+                  <button
+                    className="spill danger"
+                    type="button"
+                    onClick={cancelSync}
+                    disabled={sync.cancelling}
+                  >
+                    {sync.cancelling ? "Cancelling…" : "Cancel"}
+                  </button>
+                )}
+              </div>
+            )}
+
+            {showSteps && (
+              <ol className="syncsteps" aria-label="Sync stages">
+                {SYNC_ORDER.map((key) => {
+                  const step = stepByKey[key] || { key, state: "pending", detail: null, at: null };
+                  const cls = STATE_CLASS[step.state] || "waiting";
+                  const showDetail =
+                    !!step.detail &&
+                    (cls === "skipped" ||
+                      cls === "failed" ||
+                      (cls === "running" && (key === "gen" || key === "add")));
+                  return (
+                    <StageRow
+                      key={key}
+                      step={step}
+                      live={!frozen}
+                      duration={stepDuration(key)}
+                      showDetail={showDetail}
+                    />
+                  );
+                })}
+              </ol>
+            )}
+
+            {note && <div className={`syncnote${noteErr ? " err" : ""}`}>{note}</div>}
+
+            {active && sync.last && (
+              <div className="syncfoot">
+                <div className="sblockhead">
+                  {sync.last.status === "done" ? "Last sync" : "Last sync failed"}
+                </div>
+                <div className="syncfootval">{sync.last.summary || "—"}</div>
+              </div>
+            )}
+
+            <div className="slive2" aria-live="polite">
+              {liveText}
+            </div>
           </div>
         )}
       </header>
