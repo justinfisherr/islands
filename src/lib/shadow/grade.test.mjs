@@ -103,7 +103,11 @@ test('deck: every authored example passes its own word gate', async () => {
     .filter((w) => !grade(w.example, w.example, w.term)?.passed)
     .map((w) => w.term);
   assert.deepEqual(failed, []);
-  assert.equal(words.filter((w) => w.example).length, 248);
+  // A floor, not an exact count: the deck grows on every sync and an exact
+  // number turns each refresh into a red test. This still catches a generator
+  // that silently drops examples.
+  const withExample = words.filter((w) => w.example).length;
+  assert.ok(withExample >= 200, `only ${withExample} words carry an example`);
 });
 
 test('grade: heard nothing returns null, so no attempt is consumed', () => {
