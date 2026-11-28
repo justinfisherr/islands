@@ -770,3 +770,16 @@ h2 .h2mark { color: #ffd54f; margin-right: 8px; vertical-align: -2px; }
 }
 .shadowcta a:hover, .shadowcta a:focus-visible { background: #4fc3a1; color: #0c1620; }
 .shadowcta .note { display: block; margin: 8px 0 0; font-size: 13px; color: #8fa6b8; }
+.pushcta { margin: 12px 0 0; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.pushcta button {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px;
+  border: 1px solid #4fc3a1; border-radius: 999px; background: transparent;
+  color: #4fc3a1; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+}
+.pushcta button:hover, .pushcta button:focus-visible { background: #4fc3a1; color: #0c1620; }
+.pushcta button:disabled { opacity: 0.6; cursor: default; }
+.pushcta button.on { border-color: #2c5f4f; color: #8fa6b8; }
+.pushcta button.on:hover, .pushcta button.on:focus-visible { background: transparent; color: #8fa6b8; }
+.pushdot { width: 8px; height: 8px; border-radius: 999px; background: #4fc3a1; flex: none; }
+.pushcta .note { font-size: 13px; color: #8fa6b8; line-height: 1.45; }
+.pushhint { font-size: 13px; color: #8fa6b8; line-height: 1.45; }

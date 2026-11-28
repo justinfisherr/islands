@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import PushCta from "./components/PushCta.jsx";
 
 const SYNC_API = "https://home-lilac-five.vercel.app/api/sync";
 const SYNC_TOKEN = import.meta.env.VITE_SYNC_TOKEN || "";
@@ -331,6 +332,26 @@ export default function App() {
   }, []);
 
   useEffect(load, [load]);
+
+  // /w/<term> is what a word notification opens. Narrow the browser to that
+  // word and expand it, so the tap lands straight on the meaning.
+  useEffect(() => {
+    const match = window.location.pathname.match(/^\/w\/(.+)$/);
+    if (!match) return;
+    let term = match[1];
+    try {
+      term = decodeURIComponent(term);
+    } catch {
+      /* keep the raw value */
+    }
+    setQuery(term);
+    setExpanded(term);
+    const id = setTimeout(() => {
+      const el = document.getElementById("words");
+      if (el) el.scrollIntoView({ block: "start" });
+    }, 400);
+    return () => clearTimeout(id);
+  }, []);
 
   useEffect(() => {
     const t = setTimeout(() => setQ(query.trim().toLowerCase()), 180);
@@ -1070,6 +1091,8 @@ export default function App() {
             <a href="/shadow">Practice shadowing</a>
             <span className="note">Say ten sentences back and get scored.</span>
           </div>
+
+          <PushCta />
         </section>
 
         <section id="grid">
