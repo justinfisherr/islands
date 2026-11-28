@@ -57,7 +57,9 @@ export default async function handler(req, res) {
 
     const url = `${SITE}/w/${encodeURIComponent(word.term)}`
     const result = await pushWord(word, { url, tag: `word-${word.term}` })
-    if (!result.sent) return res.status(200).json({ skipped: 'nothing delivered', devices: result.devices })
+    if (!result.sent) {
+      return res.status(200).json({ skipped: 'nothing delivered', devices: result.devices, failures: result.failures })
+    }
 
     await recordSend(word.term)
     return res.status(200).json({ ok: true, term: word.term, meaning: word.meaning, url, ...result })
