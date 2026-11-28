@@ -40,7 +40,7 @@ export default async function handler(req, res) {
   if (!authorized(req)) return res.status(401).json({ error: 'unauthorized' })
 
   const start = Number(process.env.WORD_PUSH_START ?? 8)
-  const end = Number(process.env.WORD_PUSH_END ?? 22)
+  const end = Number(process.env.WORD_PUSH_END ?? 23)
   const hour = localHour()
   if (!withinWindow(hour, start, end)) {
     return res.status(200).json({ skipped: 'quiet hours', hour, window: [start, end] })

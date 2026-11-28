@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { currentSubscription, disablePush, enablePush, isIOS, isStandalone, permission, syncPush } from "../lib/push.js";
 
-// A word every half hour, pushed to the home screen app. iOS only allows this
+// A word every two hours, pushed to the home screen app. iOS only allows this
 // inside a Home Screen app, so that case gets the install hint instead.
 export default function PushCta() {
   const [state, setState] = useState("checking");
@@ -59,7 +59,7 @@ export default function PushCta() {
       {state === "on" ? (
         <button type="button" className="on" onClick={turnOff}>
           <span className="pushdot" aria-hidden="true" />
-          A word every half hour · on
+          A word every two hours · on
         </button>
       ) : state === "install" || state === "unsupported" ? (
         <span className="pushhint">
@@ -67,7 +67,7 @@ export default function PushCta() {
         </span>
       ) : (
         <button type="button" onClick={turnOn} disabled={state === "busy"}>
-          {state === "busy" ? "Turning on…" : "A word every half hour"}
+          {state === "busy" ? "Turning on…" : "A word every two hours"}
         </button>
       )}
       <span className="note">

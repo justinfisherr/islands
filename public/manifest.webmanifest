@@ -1,7 +1,7 @@
 {
   "name": "My Korean — Vocabulary Islands",
   "short_name": "My Korean",
-  "description": "A word from your Anki deck every half hour.",
+  "description": "A word from your Anki deck every two hours.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
