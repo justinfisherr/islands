@@ -1,4 +1,4 @@
-import { allWords, pickWord } from '../../lib/words.js'
+import { allWords, lapsedWords, pickLapsedWord } from '../../lib/words.js'
 import { pushWord, recentTerms, recordSend, subscriptionCount } from '../../lib/push.js'
 
 // The 30-minute sender. Kairi's timer calls this with the shared secret.
@@ -52,8 +52,12 @@ export default async function handler(req, res) {
 
     const words = allWords()
     const recent = await recentTerms(30)
-    const word = pickWord(words, recent)
-    if (!word) return res.status(200).json({ skipped: 'no words' })
+    // Only cards that have slipped and are still on a short interval. Sending
+    // nothing is better than sending a word he already holds.
+    const pool = lapsedWords(words)
+    if (!pool.length) return res.status(200).json({ skipped: 'no lapsed words' })
+    const word = pickLapsedWord(words, recent)
+    if (!word) return res.status(200).json({ skipped: 'no lapsed words' })
 
     const url = `${SITE}/w/${encodeURIComponent(word.term)}`
     const result = await pushWord(word, { url, tag: `word-${word.term}` })
@@ -62,7 +66,7 @@ export default async function handler(req, res) {
     }
 
     await recordSend(word.term)
-    return res.status(200).json({ ok: true, term: word.term, meaning: word.meaning, url, ...result })
+    return res.status(200).json({ ok: true, term: word.term, meaning: word.meaning, lapses: word.lapses, interval_days: word.interval_days, pool: pool.length, url, ...result })
   } catch (e) {
     return res.status(500).json({ error: String(e && e.message ? e.message : e) })
   }

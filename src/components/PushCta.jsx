@@ -74,7 +74,7 @@ export default function PushCta() {
         {note ||
           (state === "on"
             ? "Between 8am and 10pm. Tap a notification to open the word."
-            : "One word from your deck, weighted toward the shaky ones. Tap it to see the meaning.")}
+            : "Only words you have lapsed on and are still shaky on. Tap it to see the meaning.")}
       </span>
     </div>
   );
