@@ -95,7 +95,7 @@ def message(cards: list[dict]) -> tuple[str, str, str]:
         shown += f" and {len(terms) - 4} more"
     one = len(terms) == 1
     title = f"{terms[0]} is waiting" if one else f"{len(terms)} words waiting"
-    body = f"{shown} — due in Anki."
+    body = f"{shown} — due again in Anki."
     url = f"/w/{urllib.parse.quote(terms[0])}"
     return title, body, url
 
