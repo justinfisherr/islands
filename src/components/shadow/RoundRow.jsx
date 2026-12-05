@@ -15,7 +15,9 @@ const whenLong = (iso) =>
   });
 
 function sourceLabel(round) {
-  return round.source === 'island' ? round.island || 'island' : 'weakest first';
+  if (round.source === 'island') return round.island || 'island';
+  if (round.source === 'lapsed') return 'recently lapsed';
+  return 'weakest first';
 }
 
 export function RoundRow({ round, expanded, onToggle }) {

@@ -68,6 +68,20 @@ def cards_info(col: Collection) -> list[dict]:
     return out
 
 
+def last_lapses(col: Collection) -> dict[int, str]:
+    """Date of each card's most recent lapse, from the review log.
+
+    A lapse is a review answer of Again — revlog type 1 (review), ease 1. Anki
+    only hands us a lapse count on the card, so the date has to come from here.
+    """
+    out: dict[int, str] = {}
+    for cid, rid in col.db.all(
+        "select cid, max(id) from revlog where type = 1 and ease = 1 group by cid"
+    ):
+        out[cid] = datetime.fromtimestamp(rid / 1000).date().isoformat()
+    return out
+
+
 def word_health(card: dict) -> tuple[str, float]:
     ctype = card.get("type", 0)
     if ctype == 0:  # new — essentially no health
@@ -85,6 +99,7 @@ def build_data() -> dict:
     col = _collection()
     try:
         cards = cards_info(col)
+        lapsed_at = last_lapses(col)
     finally:
         col.close()
 
@@ -106,6 +121,7 @@ def build_data() -> dict:
             "status": status,
             "interval_days": c.get("interval", 0) if c.get("type", 0) == 2 else 0,
             "lapses": c.get("lapses", 0),
+            "last_lapse": lapsed_at.get(c["cardId"]),
             "leech": c["leech"],
             "suspended": c.get("queue", 0) == -1,
             "health": health,

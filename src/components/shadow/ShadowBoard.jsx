@@ -82,6 +82,7 @@ export default function ShadowBoard({
   onSource,
   island,
   onIsland,
+  lapsedCount,
   onStart,
   onReload,
   openRoundId,
@@ -102,7 +103,7 @@ export default function ShadowBoard({
     return 0;
   }, [islands, island]);
 
-  const size = source === 'island' ? Math.min(10, islandCount) : 10;
+  const size = source === 'island' ? Math.min(10, islandCount) : source === 'lapsed' ? Math.min(10, lapsedCount) : 10;
 
   const visible = useMemo(() => {
     const list = rounds.filter((r) => modeFilter === 'all' || r.mode === modeFilter);
@@ -162,6 +163,14 @@ export default function ShadowBoard({
         <button
           type="button"
           className="chip"
+          aria-pressed={source === 'lapsed'}
+          onClick={() => onSource('lapsed')}
+        >
+          Recently lapsed{lapsedCount ? ` · ${lapsedCount}` : ''}
+        </button>
+        <button
+          type="button"
+          className="chip"
           aria-pressed={source === 'island'}
           onClick={() => onSource('island')}
         >
@@ -192,7 +201,7 @@ export default function ShadowBoard({
         id="shadow-start"
         className="cta sstart"
         onClick={onStart}
-        disabled={source === 'island' && !island}
+        disabled={(source === 'island' && !island) || (source === 'lapsed' && !lapsedCount)}
       >
         Start a round
       </button>
@@ -201,7 +210,11 @@ export default function ShadowBoard({
           ? size < 10
             ? `${size} words in this island have sentences.`
             : 'Round of 10.'
-          : '10 weakest words with sentences. About three minutes.'}
+          : source === 'lapsed'
+            ? lapsedCount
+              ? `${size < 10 ? size : 'Ten'} words that slipped in the last 30 days. Freshest first.`
+              : 'Nothing has lapsed in the last 30 days.'
+            : '10 weakest words with sentences. About three minutes.'}
       </div>
 
       <div className="shadowcols">

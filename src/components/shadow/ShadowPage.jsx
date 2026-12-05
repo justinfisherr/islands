@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import ShadowBoard from "./ShadowBoard.jsx";
 import ShadowRound from "./ShadowRound.jsx";
-import { flattenWords, islandsOf, pickRound } from "../../lib/shadow/select.js";
+import { flattenWords, islandsOf, recentlyLapsedWords, pickRound } from "../../lib/shadow/select.js";
 import { deleteRound, fetchShadow, flushQueue } from "../../lib/shadow/save.js";
 
 // /shadow?round=<id> is the deep link; the query param is the only state the URL carries.
@@ -40,6 +40,7 @@ export default function ShadowPage() {
 
   const shadowWords = useMemo(() => flattenWords(data), [data]);
   const shadowIslands = useMemo(() => islandsOf(shadowWords), [shadowWords]);
+  const lapsedCount = useMemo(() => recentlyLapsedWords(shadowWords).length, [shadowWords]);
 
   const loadShadow = useCallback(async () => {
     setShadowLoad("loading");
@@ -173,6 +174,7 @@ export default function ShadowPage() {
             onSource={setShadowSource}
             island={shadowIsland}
             onIsland={setShadowIsland}
+            lapsedCount={lapsedCount}
             onStart={() => startShadowRound()}
             onReload={loadShadow}
             openRoundId={openRoundId}

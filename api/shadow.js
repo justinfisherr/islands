@@ -49,7 +49,7 @@ async function ensureSchema() {
           mode         text NOT NULL,
           avg_score    smallint,
           passed       smallint NOT NULL DEFAULT 0,
-          CONSTRAINT shadow_rounds_source_chk CHECK (source IN ('weakest','island')),
+          CONSTRAINT shadow_rounds_source_chk CHECK (source IN ('weakest','island','lapsed')),
           CONSTRAINT shadow_rounds_mode_chk   CHECK (mode   IN ('mic','self')),
           CONSTRAINT shadow_rounds_size_chk   CHECK (size BETWEEN 1 AND 10),
           CONSTRAINT shadow_rounds_pass_chk   CHECK (passed BETWEEN 0 AND 10)
@@ -82,6 +82,18 @@ async function ensureSchema() {
       await p.query('CREATE INDEX IF NOT EXISTS shadow_attempts_round_idx   ON hub.shadow_attempts(round_id)')
       await p.query('CREATE INDEX IF NOT EXISTS shadow_attempts_term_idx    ON hub.shadow_attempts(term)')
       await p.query('CREATE INDEX IF NOT EXISTS shadow_attempts_created_idx ON hub.shadow_attempts(created_at DESC)')
+      // A live table keeps whatever CHECK it was born with, so "recently lapsed"
+      // has to be added explicitly — and only when the definition is missing it.
+      const chk = await p.query(
+        `SELECT pg_get_constraintdef(oid) AS def FROM pg_constraint WHERE conname = 'shadow_rounds_source_chk'`,
+      )
+      if (!chk.rows.length || !chk.rows[0].def.includes("'lapsed'")) {
+        await p.query('ALTER TABLE hub.shadow_rounds DROP CONSTRAINT IF EXISTS shadow_rounds_source_chk')
+        await p.query(`
+          ALTER TABLE hub.shadow_rounds
+            ADD CONSTRAINT shadow_rounds_source_chk CHECK (source IN ('weakest','island','lapsed'))
+        `)
+      }
     })().catch((error) => {
       if (error && (error.code === '42P07' || error.code === '23505')) return
       schemaPromise = null
@@ -240,7 +252,7 @@ async function opOpen(body) {
   const p = db()
   const clientId = text(body.client_id, 64)
   const size = Number(body.size)
-  const source = body.source === 'island' ? 'island' : 'weakest'
+  const source = body.source === 'island' ? 'island' : body.source === 'lapsed' ? 'lapsed' : 'weakest'
   const island = source === 'island' ? text(body.island, 40) : null
   const mode = body.mode === 'self' ? 'self' : 'mic'
   if (!clientId) return [400, { error: 'client_id required' }]

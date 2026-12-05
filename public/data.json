@@ -1,23 +1,9 @@
 {
-  "generated_at": "2026-11-25T04:36:37.525238+00:00",
+  "generated_at": "2026-12-05T16:44:16.275207+00:00",
   "deck": "Korean-lingq",
-  "total_words": 283,
-  "overall_health": 0.475,
-  "leeches": [
-    {
-      "term": "바르다",
-      "meaning": "to apply, spread (cream)",
-      "base_form": "",
-      "example": "저는 매일 아침에 얼굴에 크림을 바릅니다.",
-      "example_en": "I apply cream to my face every morning.",
-      "mnemonic": "'bar' of lotion — spread it on (before the run).",
-      "similar": "칠하다",
-      "lapses": 0,
-      "suspended": true,
-      "interval_days": 8,
-      "status": "review"
-    }
-  ],
+  "total_words": 317,
+  "overall_health": 0.543,
+  "leeches": [],
   "domains": [
     {
       "id": "everyday",
@@ -29,7 +15,7 @@
           "name": "Feelings & States",
           "name_native": "감정",
           "size": 20,
-          "health": 0.552,
+          "health": 0.687,
           "words": [
             {
               "term": "슬프다",
@@ -42,6 +28,7 @@
               "status": "review",
               "interval_days": 53,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.767
@@ -55,11 +42,12 @@
               "mnemonic": "'gi-ppeo' like 'giddy' — happy.",
               "similar": "행복하다",
               "status": "review",
-              "interval_days": 47,
+              "interval_days": 305,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.745
+              "health": 1.0
             },
             {
               "term": "긴장되다",
@@ -70,11 +58,12 @@
               "mnemonic": "'gin-jang' — wound tight like a string, nervous.",
               "similar": "떨리다",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 34,
               "lapses": 0,
+              "last_lapse": "2026-11-06",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.684
             },
             {
               "term": "뿌듯하다",
@@ -87,6 +76,7 @@
               "status": "review",
               "interval_days": 42,
               "lapses": 1,
+              "last_lapse": "2026-10-05",
               "leech": false,
               "suspended": false,
               "health": 0.724
@@ -100,11 +90,12 @@
               "mnemonic": "'giddy' — giddy for the new record.",
               "similar": "기대하다",
               "status": "review",
-              "interval_days": 14,
+              "interval_days": 45,
               "lapses": 1,
+              "last_lapse": "2026-11-10",
               "leech": false,
               "suspended": false,
-              "health": 0.521
+              "health": 0.736
             },
             {
               "term": "반갑다",
@@ -117,6 +108,7 @@
               "status": "review",
               "interval_days": 31,
               "lapses": 1,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
               "health": 0.667
@@ -130,11 +122,12 @@
               "mnemonic": "'pyeon' like pyjamas — comfy.",
               "similar": "편안하다",
               "status": "review",
-              "interval_days": 41,
-              "lapses": 0,
+              "interval_days": 6,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.719
+              "health": 0.374
             },
             {
               "term": "마음에 들다",
@@ -145,11 +138,12 @@
               "mnemonic": "들다 (deul-da) ~ 'delve' — the thing you like delves into your heart.",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 33,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.678
             },
             {
               "term": "고민하다",
@@ -160,11 +154,12 @@
               "mnemonic": "'go-min' — go over it in your mind, worry.",
               "similar": "걱정하다",
               "status": "review",
-              "interval_days": 20,
+              "interval_days": 68,
               "lapses": 1,
+              "last_lapse": "2026-10-14",
               "leech": false,
               "suspended": false,
-              "health": 0.586
+              "health": 0.814
             },
             {
               "term": "바라다",
@@ -175,11 +170,12 @@
               "mnemonic": "I am the genie para para",
               "similar": "원하다, 희망하다",
               "status": "review",
-              "interval_days": 5,
-              "lapses": 0,
+              "interval_days": 7,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.4
             },
             {
               "term": "원하다",
@@ -190,11 +186,12 @@
               "mnemonic": "'won' — you 'want' it.",
               "similar": "바라다",
               "status": "review",
-              "interval_days": 3,
+              "interval_days": 18,
               "lapses": 0,
+              "last_lapse": "2026-10-09",
               "leech": false,
               "suspended": false,
-              "health": 0.267
+              "health": 0.566
             },
             {
               "term": "아무런",
@@ -205,11 +202,12 @@
               "mnemonic": "'amu' like 'a moo' — not any, not even a cow.",
               "similar": "아무",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 29,
               "lapses": 0,
+              "last_lapse": "2026-10-06",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.654
             },
             {
               "term": "흐리다",
@@ -220,11 +218,12 @@
               "mnemonic": "'heu' like haze — cloudy (sad but hopeful).",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 36,
               "lapses": 0,
+              "last_lapse": "2026-11-14",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.695
             },
             {
               "term": "미소",
@@ -237,6 +236,7 @@
               "status": "review",
               "interval_days": 57,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.781
@@ -250,11 +250,12 @@
               "mnemonic": "'jja-jeung' — the 'jja' of irritation grinding your teeth.",
               "similar": "화나다",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 28,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.648
             },
             {
               "term": "화나다",
@@ -265,11 +266,12 @@
               "mnemonic": "화 (fire/anger) + 나다 (to arise) — anger arises, you get mad.",
               "similar": "짜증나다",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 27,
               "lapses": 0,
+              "last_lapse": "2026-11-14",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.641
             },
             {
               "term": "행복하다",
@@ -282,6 +284,7 @@
               "status": "review",
               "interval_days": 55,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.774
@@ -297,6 +300,7 @@
               "status": "review",
               "interval_days": 54,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.771
@@ -312,6 +316,7 @@
               "status": "review",
               "interval_days": 40,
               "lapses": 1,
+              "last_lapse": "2026-10-13",
               "leech": false,
               "suspended": false,
               "health": 0.714
@@ -325,11 +330,12 @@
               "mnemonic": "목이 말라요 — your 목 (throat) is 'malla' dry, like a parched marshmallow (말라).",
               "similar": "",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 30,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.661
             }
           ]
         },
@@ -338,7 +344,7 @@
           "name": "Time & Frequency",
           "name_native": "시간",
           "size": 18,
-          "health": 0.509,
+          "health": 0.599,
           "words": [
             {
               "term": "오전",
@@ -350,7 +356,8 @@
               "similar": "오후",
               "status": "review",
               "interval_days": 5,
-              "lapses": 0,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
               "health": 0.345
@@ -366,6 +373,7 @@
               "status": "review",
               "interval_days": 31,
               "lapses": 1,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
               "health": 0.667
@@ -381,6 +389,7 @@
               "status": "review",
               "interval_days": 24,
               "lapses": 1,
+              "last_lapse": "2026-10-28",
               "leech": false,
               "suspended": false,
               "health": 0.619
@@ -394,11 +403,12 @@
               "mnemonic": "저 (that) + 번 (time) — that time before.",
               "similar": "지난번",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 32,
               "lapses": 0,
+              "last_lapse": "2026-11-18",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.673
             },
             {
               "term": "드디어",
@@ -409,11 +419,12 @@
               "mnemonic": "'D-Day' — finally, flow state.",
               "similar": "마침내",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 29,
               "lapses": 0,
+              "last_lapse": "2026-10-19",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.654
             },
             {
               "term": "점점",
@@ -426,6 +437,7 @@
               "status": "review",
               "interval_days": 31,
               "lapses": 1,
+              "last_lapse": "2026-10-17",
               "leech": false,
               "suspended": false,
               "health": 0.667
@@ -441,6 +453,7 @@
               "status": "review",
               "interval_days": 27,
               "lapses": 1,
+              "last_lapse": "2026-10-17",
               "leech": false,
               "suspended": false,
               "health": 0.641
@@ -454,11 +467,12 @@
               "mnemonic": "'bar' — walk straight in, right away.",
               "similar": "곧, 바로바로, 즉시",
               "status": "review",
-              "interval_days": 8,
-              "lapses": 0,
+              "interval_days": 5,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.345
             },
             {
               "term": "바로바로",
@@ -469,11 +483,12 @@
               "mnemonic": "'bar-bar' — a fast bartender, right away.",
               "similar": "바로, 금방",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 32,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.673
             },
             {
               "term": "잠깐",
@@ -484,11 +499,12 @@
               "mnemonic": "'jam' (잠 = sleep) — a moment, a quick nap.",
               "similar": "잠시",
               "status": "review",
-              "interval_days": 47,
-              "lapses": 0,
+              "interval_days": 9,
+              "lapses": 1,
+              "last_lapse": "2026-12-02",
               "leech": false,
               "suspended": false,
-              "health": 0.745
+              "health": 0.443
             },
             {
               "term": "금세",
@@ -499,11 +515,12 @@
               "mnemonic": "'geum' like gem — grab the gem right away (the 'good immediately' bug).",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 31,
               "lapses": 0,
+              "last_lapse": "2026-10-23",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.667
             },
             {
               "term": "먼저",
@@ -514,11 +531,12 @@
               "mnemonic": "'meon' like Monday — first in line.",
               "similar": "우선, 첫",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 32,
               "lapses": 0,
+              "last_lapse": "2026-10-30",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.673
             },
             {
               "term": "오래되다",
@@ -529,11 +547,12 @@
               "mnemonic": "오래 (o-rae) ~ 'old-ray' — left in the sun so long it aged.",
               "similar": "새롭다",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 28,
               "lapses": 0,
+              "last_lapse": "2026-10-21",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.648
             },
             {
               "term": "새롭다",
@@ -544,11 +563,12 @@
               "mnemonic": "새 = bird AND new — brand-new.",
               "similar": "새, 오래되다",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 9,
               "lapses": 2,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.443
             },
             {
               "term": "제시간",
@@ -561,6 +581,7 @@
               "status": "review",
               "interval_days": 50,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.756
@@ -576,6 +597,7 @@
               "status": "review",
               "interval_days": 48,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.749
@@ -590,7 +612,8 @@
               "similar": "저번",
               "status": "review",
               "interval_days": 6,
-              "lapses": 1,
+              "lapses": 2,
+              "last_lapse": "2026-11-29",
               "leech": false,
               "suspended": false,
               "health": 0.374
@@ -606,6 +629,7 @@
               "status": "review",
               "interval_days": 47,
               "lapses": 1,
+              "last_lapse": "2026-10-26",
               "leech": false,
               "suspended": false,
               "health": 0.745
@@ -617,7 +641,7 @@
           "name": "Home",
           "name_native": "집",
           "size": 10,
-          "health": 0.57,
+          "health": 0.647,
           "words": [
             {
               "term": "침대",
@@ -630,6 +654,7 @@
               "status": "review",
               "interval_days": 37,
               "lapses": 1,
+              "last_lapse": "2026-10-21",
               "leech": false,
               "suspended": false,
               "health": 0.7
@@ -645,6 +670,7 @@
               "status": "review",
               "interval_days": 285,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 1.0
@@ -660,6 +686,7 @@
               "status": "review",
               "interval_days": 32,
               "lapses": 1,
+              "last_lapse": "2026-10-19",
               "leech": false,
               "suspended": false,
               "health": 0.673
@@ -673,11 +700,12 @@
               "mnemonic": "입 (mouth) + 구 (opening) — the mouth of a building.",
               "similar": "출구",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 34,
               "lapses": 0,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.684
             },
             {
               "term": "텅",
@@ -688,11 +716,12 @@
               "mnemonic": "'teong' — a hollow drum going tong, empty.",
               "similar": "비다",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 26,
               "lapses": 0,
+              "last_lapse": "2026-10-16",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.634
             },
             {
               "term": "씻다",
@@ -703,11 +732,12 @@
               "mnemonic": "'ssi' like swish — wash.",
               "similar": "닦다",
               "status": "review",
-              "interval_days": 44,
-              "lapses": 0,
+              "interval_days": 1,
+              "lapses": 4,
+              "last_lapse": "2026-12-04",
               "leech": false,
               "suspended": false,
-              "health": 0.732
+              "health": 0.133
             },
             {
               "term": "누르다",
@@ -718,11 +748,12 @@
               "mnemonic": "'nudge' — press.",
               "similar": "",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 26,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.634
             },
             {
               "term": "집",
@@ -735,6 +766,7 @@
               "status": "review",
               "interval_days": 64,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.803
@@ -748,11 +780,12 @@
               "mnemonic": "'young-hwa' — a young star on screen.",
               "similar": "",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 37,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.7
             },
             {
               "term": "닦다",
@@ -763,11 +796,12 @@
               "mnemonic": "닦다 — 'duck the' mess: wipe it clean (닦다 ~ 'duck-duh'). Hotdog",
               "similar": "씻다",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 13,
               "lapses": 1,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.508
             }
           ]
         },
@@ -776,7 +810,7 @@
           "name": "People",
           "name_native": "사람",
           "size": 8,
-          "health": 0.678,
+          "health": 0.765,
           "words": [
             {
               "term": "여자친구",
@@ -789,6 +823,7 @@
               "status": "review",
               "interval_days": 50,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.756
@@ -802,11 +837,12 @@
               "mnemonic": "한국 (Korea) + 인 (person) — Korean.",
               "similar": "한국사람",
               "status": "review",
-              "interval_days": 40,
+              "interval_days": 317,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.714
+              "health": 1.0
             },
             {
               "term": "모두",
@@ -817,11 +853,12 @@
               "mnemonic": "'mo-du' — all the cows moo-du.",
               "similar": "전부",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 35,
               "lapses": 0,
+              "last_lapse": "2026-10-21",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.689
             },
             {
               "term": "그들",
@@ -832,11 +869,12 @@
               "mnemonic": "그 (that) + 들 (plural) — those people, they.",
               "similar": "우리",
               "status": "review",
-              "interval_days": 14,
+              "interval_days": 28,
               "lapses": 1,
+              "last_lapse": "2026-10-13",
               "leech": false,
               "suspended": false,
-              "health": 0.521
+              "health": 0.648
             },
             {
               "term": "친구의 친구",
@@ -849,6 +887,7 @@
               "status": "review",
               "interval_days": 58,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.784
@@ -864,6 +903,7 @@
               "status": "review",
               "interval_days": 51,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.76
@@ -879,6 +919,7 @@
               "status": "review",
               "interval_days": 53,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.767
@@ -894,6 +935,7 @@
               "status": "review",
               "interval_days": 41,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.719
@@ -905,7 +947,7 @@
           "name": "Body & Health",
           "name_native": "몸·건강",
           "size": 5,
-          "health": 0.536,
+          "health": 0.555,
           "words": [
             {
               "term": "다리",
@@ -916,11 +958,12 @@
               "mnemonic": "'da-ri' like 'dolly' — a dolly's legs.",
               "similar": "팔",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 2,
+              "interval_days": 4,
+              "lapses": 3,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.31
             },
             {
               "term": "살",
@@ -932,7 +975,8 @@
               "similar": "몸무게",
               "status": "review",
               "interval_days": 6,
-              "lapses": 0,
+              "lapses": 1,
+              "last_lapse": "2026-11-29",
               "leech": false,
               "suspended": false,
               "health": 0.374
@@ -948,6 +992,7 @@
               "status": "review",
               "interval_days": 58,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.784
@@ -963,6 +1008,7 @@
               "status": "review",
               "interval_days": 28,
               "lapses": 1,
+              "last_lapse": "2026-10-16",
               "leech": false,
               "suspended": false,
               "health": 0.648
@@ -978,6 +1024,7 @@
               "status": "review",
               "interval_days": 30,
               "lapses": 1,
+              "last_lapse": "2026-10-18",
               "leech": false,
               "suspended": false,
               "health": 0.661
@@ -989,7 +1036,7 @@
           "name": "Work & Study",
           "name_native": "일·공부",
           "size": 4,
-          "health": 0.446,
+          "health": 0.556,
           "words": [
             {
               "term": "교실",
@@ -1002,6 +1049,7 @@
               "status": "review",
               "interval_days": 54,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.771
@@ -1015,11 +1063,12 @@
               "mnemonic": "일 (work) + 자리 (seat) — a work seat, a job.",
               "similar": "직업",
               "status": "review",
-              "interval_days": 1,
+              "interval_days": 5,
               "lapses": 0,
+              "last_lapse": "2026-10-16",
               "leech": false,
               "suspended": false,
-              "health": 0.133
+              "health": 0.345
             },
             {
               "term": "배우다",
@@ -1030,11 +1079,12 @@
               "mnemonic": "'bae-u' — 'by-woo' — learn by doing.",
               "similar": "공부하다",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 9,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.443
             },
             {
               "term": "완료",
@@ -1047,6 +1097,7 @@
               "status": "review",
               "interval_days": 31,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.667
@@ -1065,7 +1116,7 @@
           "name": "Food & Drinks",
           "name_native": "음식",
           "size": 8,
-          "health": 0.635,
+          "health": 0.699,
           "words": [
             {
               "term": "계란",
@@ -1078,6 +1129,7 @@
               "status": "review",
               "interval_days": 33,
               "lapses": 1,
+              "last_lapse": "2026-10-19",
               "leech": false,
               "suspended": false,
               "health": 0.678
@@ -1093,6 +1145,7 @@
               "status": "review",
               "interval_days": 43,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.728
@@ -1108,6 +1161,7 @@
               "status": "review",
               "interval_days": 67,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.812
@@ -1123,6 +1177,7 @@
               "status": "review",
               "interval_days": 29,
               "lapses": 1,
+              "last_lapse": "2026-10-19",
               "leech": false,
               "suspended": false,
               "health": 0.654
@@ -1138,6 +1193,7 @@
               "status": "review",
               "interval_days": 42,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.724
@@ -1151,11 +1207,12 @@
               "mnemonic": "'dulce' (sweet) — sweet like the blues line.",
               "similar": "",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 17,
               "lapses": 1,
+              "last_lapse": "2026-11-24",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.556
             },
             {
               "term": "상큼하다",
@@ -1166,11 +1223,12 @@
               "mnemonic": "'sang-keum' like kumquat — citrusy fresh.",
               "similar": "",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 27,
               "lapses": 0,
+              "last_lapse": "2026-11-06",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.641
             },
             {
               "term": "음료수",
@@ -1183,6 +1241,7 @@
               "status": "review",
               "interval_days": 62,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.797
@@ -1194,7 +1253,7 @@
           "name": "Cooking & Eating",
           "name_native": "요리",
           "size": 4,
-          "health": 0.371,
+          "health": 0.668,
           "words": [
             {
               "term": "끓이다",
@@ -1205,11 +1264,12 @@
               "mnemonic": "'kkeul' like kettle — boil.",
               "similar": "",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 36,
               "lapses": 0,
+              "last_lapse": "2026-10-21",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.695
             },
             {
               "term": "씹다",
@@ -1220,11 +1280,12 @@
               "mnemonic": "'ssip' — chew, then sip.",
               "similar": "",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 35,
               "lapses": 0,
+              "last_lapse": "2026-11-08",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.689
             },
             {
               "term": "까다",
@@ -1235,11 +1296,12 @@
               "mnemonic": "'kka' — the scrape of a peeler.",
               "similar": "",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 13,
               "lapses": 0,
+              "last_lapse": "2026-10-18",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.508
             },
             {
               "term": "드시고 가세요",
@@ -1250,11 +1312,12 @@
               "mnemonic": "드시고 가세요 — 'd'you see? (드시고) — go (가세요) only after you eat here.",
               "similar": "",
               "status": "review",
-              "interval_days": 17,
+              "interval_days": 57,
               "lapses": 1,
+              "last_lapse": "2026-10-23",
               "leech": false,
               "suspended": false,
-              "health": 0.556
+              "health": 0.781
             }
           ]
         }
@@ -1270,7 +1333,7 @@
           "name": "Shops & Money",
           "name_native": "상점·돈",
           "size": 14,
-          "health": 0.57,
+          "health": 0.675,
           "words": [
             {
               "term": "가게",
@@ -1283,6 +1346,7 @@
               "status": "review",
               "interval_days": 31,
               "lapses": 1,
+              "last_lapse": "2026-10-26",
               "leech": false,
               "suspended": false,
               "health": 0.667
@@ -1296,11 +1360,12 @@
               "mnemonic": "매 (mae) ~ 'my' — 'my' store, where the stuff sits until you buy it.",
               "similar": "가게, 시장",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 36,
               "lapses": 0,
+              "last_lapse": "2026-10-16",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.695
             },
             {
               "term": "시장",
@@ -1313,6 +1378,7 @@
               "status": "review",
               "interval_days": 24,
               "lapses": 1,
+              "last_lapse": "2026-10-05",
               "leech": false,
               "suspended": false,
               "health": 0.619
@@ -1328,6 +1394,7 @@
               "status": "review",
               "interval_days": 40,
               "lapses": 1,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
               "health": 0.714
@@ -1341,11 +1408,12 @@
               "mnemonic": "사다 (sa-da) ~ 'sold' — to buy is the flip side of something being sold.",
               "similar": "",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 12,
               "lapses": 2,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.493
             },
             {
               "term": "싸다",
@@ -1356,11 +1424,12 @@
               "mnemonic": "'ssa' like 'sale' — cheap.",
               "similar": "비싸다",
               "status": "review",
-              "interval_days": 22,
+              "interval_days": 74,
               "lapses": 1,
+              "last_lapse": "2026-10-16",
               "leech": false,
               "suspended": false,
-              "health": 0.603
+              "health": 0.831
             },
             {
               "term": "주문하다",
@@ -1373,6 +1442,7 @@
               "status": "review",
               "interval_days": 43,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.728
@@ -1388,6 +1458,7 @@
               "status": "review",
               "interval_days": 97,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.882
@@ -1401,11 +1472,12 @@
               "mnemonic": "최고 (best) + 애정 (love) — your #1 fave.",
               "similar": "최고",
               "status": "review",
-              "interval_days": 19,
-              "lapses": 1,
+              "interval_days": 9,
+              "lapses": 2,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.576
+              "health": 0.443
             },
             {
               "term": "인증샷",
@@ -1416,11 +1488,12 @@
               "mnemonic": "인증 (proof) + 샷 (shot) — a proof photo.",
               "similar": "사진",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 36,
               "lapses": 0,
+              "last_lapse": "2026-10-19",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.695
             },
             {
               "term": "봉지",
@@ -1433,6 +1506,7 @@
               "status": "review",
               "interval_days": 52,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.764
@@ -1446,11 +1520,12 @@
               "mnemonic": "영수증 — 'young Sue' (영수) wants proof (증) she paid: the receipt.",
               "similar": "",
               "status": "review",
-              "interval_days": 12,
+              "interval_days": 33,
               "lapses": 1,
+              "last_lapse": "2026-10-31",
               "leech": false,
               "suspended": false,
-              "health": 0.493
+              "health": 0.678
             },
             {
               "term": "빌리다",
@@ -1461,11 +1536,12 @@
               "mnemonic": "빌리다 — 'Billy'-da: Bill borrows (빌리다) everything, never buys his own.",
               "similar": "빌려주다",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 21,
               "lapses": 1,
+              "last_lapse": "2026-11-18",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.595
             },
             {
               "term": "결제하다",
@@ -1476,11 +1552,12 @@
               "mnemonic": "결제하다 — 'gyeol-je' ~ 'call-J': call the cashier to settle (결제) the bill.",
               "similar": "지불하다",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 28,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.648
             }
           ]
         }
@@ -1496,7 +1573,7 @@
           "name": "Clothing & Colors",
           "name_native": "옷·색",
           "size": 8,
-          "health": 0.641,
+          "health": 0.607,
           "words": [
             {
               "term": "입다",
@@ -1507,11 +1584,12 @@
               "mnemonic": "'ip' like zip — zip up your clothes.",
               "similar": "신다, 끼다, 갈아입다",
               "status": "review",
-              "interval_days": 7,
-              "lapses": 0,
+              "interval_days": 5,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.345
             },
             {
               "term": "신다",
@@ -1524,6 +1602,7 @@
               "status": "review",
               "interval_days": 31,
               "lapses": 1,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
               "health": 0.667
@@ -1537,11 +1616,12 @@
               "mnemonic": "Is that a ring?? No its a key",
               "similar": "갈아입다, 신다, 입다",
               "status": "review",
-              "interval_days": 5,
-              "lapses": 0,
+              "interval_days": 7,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.4
             },
             {
               "term": "갈아입다",
@@ -1554,6 +1634,7 @@
               "status": "review",
               "interval_days": 94,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.876
@@ -1569,6 +1650,7 @@
               "status": "review",
               "interval_days": 19,
               "lapses": 1,
+              "last_lapse": "2026-11-02",
               "leech": false,
               "suspended": false,
               "health": 0.576
@@ -1582,11 +1664,12 @@
               "mnemonic": "'pa-ran' — a 'paranormal' blue glow.",
               "similar": "파랗다",
               "status": "review",
-              "interval_days": 44,
-              "lapses": 0,
+              "interval_days": 2,
+              "lapses": 2,
+              "last_lapse": "2026-12-02",
               "leech": false,
               "suspended": false,
-              "health": 0.732
+              "health": 0.211
             },
             {
               "term": "검은색",
@@ -1597,11 +1680,12 @@
               "mnemonic": "'geom' — a dark 'gem', black.",
               "similar": "검다",
               "status": "review",
-              "interval_days": 48,
+              "interval_days": 318,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.749
+              "health": 1.0
             },
             {
               "term": "잠바",
@@ -1614,6 +1698,7 @@
               "status": "review",
               "interval_days": 58,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.784
@@ -1632,7 +1717,7 @@
           "name": "Getting Around",
           "name_native": "이동",
           "size": 19,
-          "health": 0.522,
+          "health": 0.635,
           "words": [
             {
               "term": "가다",
@@ -1643,11 +1728,12 @@
               "mnemonic": "'gotta' — gotta go (the sundown run).",
               "similar": "오다",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 13,
               "lapses": 0,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.508
             },
             {
               "term": "오다",
@@ -1660,6 +1746,7 @@
               "status": "review",
               "interval_days": 15,
               "lapses": 1,
+              "last_lapse": "2026-10-08",
               "leech": false,
               "suspended": false,
               "health": 0.533
@@ -1673,11 +1760,12 @@
               "mnemonic": "'narrow' — the road narrows as you go down.",
               "similar": "타다",
               "status": "review",
-              "interval_days": 41,
+              "interval_days": 293,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.719
+              "health": 1.0
             },
             {
               "term": "따라가다",
@@ -1689,7 +1777,8 @@
               "similar": "따르다",
               "status": "review",
               "interval_days": 7,
-              "lapses": 0,
+              "lapses": 1,
+              "last_lapse": "2026-11-30",
               "leech": false,
               "suspended": false,
               "health": 0.4
@@ -1703,11 +1792,12 @@
               "mnemonic": "'goal' — on foot, walking toward the goal.",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 35,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.689
             },
             {
               "term": "서다",
@@ -1720,6 +1810,7 @@
               "status": "review",
               "interval_days": 39,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.71
@@ -1733,11 +1824,12 @@
               "mnemonic": "'biki' like 'back off' — step aside (inner critic, move).",
               "similar": "",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 29,
               "lapses": 0,
+              "last_lapse": "2026-10-21",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.654
             },
             {
               "term": "등산",
@@ -1750,6 +1842,7 @@
               "status": "review",
               "interval_days": 31,
               "lapses": 1,
+              "last_lapse": "2026-10-17",
               "leech": false,
               "suspended": false,
               "health": 0.667
@@ -1763,11 +1856,12 @@
               "mnemonic": "'goo' like googly eyes — gawking at the record bins.",
               "similar": "관광",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 27,
               "lapses": 0,
+              "last_lapse": "2026-10-31",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.641
             },
             {
               "term": "절",
@@ -1778,11 +1872,12 @@
               "mnemonic": "'jeol' like jewel — a temple.",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 33,
               "lapses": 0,
+              "last_lapse": "2026-10-08",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.678
             },
             {
               "term": "고속도로",
@@ -1795,6 +1890,7 @@
               "status": "review",
               "interval_days": 30,
               "lapses": 1,
+              "last_lapse": "2026-10-13",
               "leech": false,
               "suspended": false,
               "health": 0.661
@@ -1810,6 +1906,7 @@
               "status": "review",
               "interval_days": 52,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.764
@@ -1825,6 +1922,7 @@
               "status": "review",
               "interval_days": 59,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.788
@@ -1838,11 +1936,12 @@
               "mnemonic": "횡단보도 — think Abbey Road: cross (횡단) the walkway (보도) on the zebra stripes.",
               "similar": "",
               "status": "review",
-              "interval_days": 8,
-              "lapses": 0,
+              "interval_days": 6,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.374
             },
             {
               "term": "자전거",
@@ -1855,6 +1954,7 @@
               "status": "review",
               "interval_days": 14,
               "lapses": 1,
+              "last_lapse": "2026-11-13",
               "leech": false,
               "suspended": false,
               "health": 0.521
@@ -1868,11 +1968,12 @@
               "mnemonic": "달리다 — don't 'dally' (달리다): run! Like your sundown runs.",
               "similar": "뛰다",
               "status": "review",
-              "interval_days": 5,
-              "lapses": 0,
+              "interval_days": 4,
+              "lapses": 2,
+              "last_lapse": "2026-11-30",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.31
             },
             {
               "term": "들어가다",
@@ -1883,11 +1984,12 @@
               "mnemonic": "들어가다 — 'the door'-eo-ga-da: go (가다) through the door (들어).",
               "similar": "나가다",
               "status": "review",
-              "interval_days": 12,
+              "interval_days": 39,
               "lapses": 1,
+              "last_lapse": "2026-10-31",
               "leech": false,
               "suspended": false,
-              "health": 0.493
+              "health": 0.71
             },
             {
               "term": "건너다",
@@ -1898,11 +2000,12 @@
               "mnemonic": "건너다 — 'get over': cross (건너) to get over to the other side. Gunna!! We gotta cross the brkdge",
               "similar": "지나가다",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 36,
               "lapses": 0,
+              "last_lapse": "2026-11-18",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.695
             },
             {
               "term": "타다",
@@ -1915,6 +2018,7 @@
               "status": "review",
               "interval_days": 53,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.767
@@ -1933,7 +2037,7 @@
           "name": "Talking",
           "name_native": "대화",
           "size": 8,
-          "health": 0.585,
+          "health": 0.634,
           "words": [
             {
               "term": "말하다",
@@ -1946,6 +2050,7 @@
               "status": "review",
               "interval_days": 60,
               "lapses": 1,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
               "health": 0.791
@@ -1959,11 +2064,12 @@
               "mnemonic": "'ya' like yak — talking, telling stories.",
               "similar": "대화, 말, 말하다",
               "status": "review",
-              "interval_days": 45,
+              "interval_days": 329,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.736
+              "health": 1.0
             },
             {
               "term": "묻다",
@@ -1974,11 +2080,12 @@
               "mnemonic": "'mut' like 'mutter' — ask under your breath.",
               "similar": "질문하다",
               "status": "review",
-              "interval_days": 7,
-              "lapses": 0,
+              "interval_days": 2,
+              "lapses": 2,
+              "last_lapse": "2026-12-02",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.211
             },
             {
               "term": "소개하다",
@@ -1989,11 +2096,12 @@
               "mnemonic": "'so-gae' — 'so, go say hi' (introduce).",
               "similar": "",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 34,
               "lapses": 0,
+              "last_lapse": "2026-11-09",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.684
             },
             {
               "term": "소리",
@@ -2004,11 +2112,12 @@
               "mnemonic": "'so-ri' — the sound you hear.",
               "similar": "",
               "status": "review",
-              "interval_days": 19,
-              "lapses": 0,
+              "interval_days": 4,
+              "lapses": 1,
+              "last_lapse": "2026-12-02",
               "leech": false,
               "suspended": false,
-              "health": 0.576
+              "health": 0.31
             },
             {
               "term": "언어",
@@ -2021,6 +2130,7 @@
               "status": "review",
               "interval_days": 22,
               "lapses": 1,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
               "health": 0.603
@@ -2034,11 +2144,12 @@
               "mnemonic": "'dae' like debate — what it's about.",
               "similar": "관하다",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 37,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.7
             },
             {
               "term": "어서오세요",
@@ -2051,6 +2162,7 @@
               "status": "review",
               "interval_days": 55,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.774
@@ -2062,7 +2174,7 @@
           "name": "Grammar & Connectives",
           "name_native": "문법",
           "size": 8,
-          "health": 0.361,
+          "health": 0.581,
           "words": [
             {
               "term": "거예요",
@@ -2073,11 +2185,12 @@
               "mnemonic": "'gonna' — the future ending (someday I'll play it).",
               "similar": "",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 34,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.684
             },
             {
               "term": "예",
@@ -2088,11 +2201,12 @@
               "mnemonic": "'yeah' — 'yeah, for example…'",
               "similar": "보기",
               "status": "review",
-              "interval_days": 23,
+              "interval_days": 63,
               "lapses": 1,
+              "last_lapse": "2026-10-16",
               "leech": false,
               "suspended": false,
-              "health": 0.611
+              "health": 0.8
             },
             {
               "term": "혹은",
@@ -2103,11 +2217,12 @@
               "mnemonic": "'ho-geun' — or, alternatively.",
               "similar": "또는",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 8,
               "lapses": 2,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.423
             },
             {
               "term": "하나",
@@ -2118,11 +2233,12 @@
               "mnemonic": "'ha-na' — 'ha, one more!'",
               "similar": "한",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 7,
               "lapses": 1,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.4
             },
             {
               "term": "따르다",
@@ -2133,11 +2249,12 @@
               "mnemonic": "'tta-ra' — follow the lead sheet.",
               "similar": "따라가다",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 23,
               "lapses": 0,
+              "last_lapse": "2026-11-14",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.611
             },
             {
               "term": "어쩌면",
@@ -2148,11 +2265,12 @@
               "mnemonic": "'eo-jjeo-myeon' — 'oh, just maybe'.",
               "similar": "아마",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 8,
               "lapses": 3,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.423
             },
             {
               "term": "수 없다",
@@ -2163,11 +2281,12 @@
               "mnemonic": "수 (way/method) + 없다 (none) — no way, can't.",
               "similar": "수 있다",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 36,
               "lapses": 0,
+              "last_lapse": "2026-10-16",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.695
             },
             {
               "term": "여전히",
@@ -2178,11 +2297,12 @@
               "mnemonic": "yo johnny are you still here?!",
               "similar": "아직",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 23,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.611
             }
           ]
         }
@@ -2198,7 +2318,7 @@
           "name": "Nature & Outdoors",
           "name_native": "자연·야외",
           "size": 4,
-          "health": 0.529,
+          "health": 0.672,
           "words": [
             {
               "term": "피다",
@@ -2209,11 +2329,12 @@
               "mnemonic": "피다 — the flower goes 'P!' (피) and blooms open.",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 28,
               "lapses": 0,
+              "last_lapse": "2026-10-26",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.648
             },
             {
               "term": "꽃",
@@ -2226,6 +2347,7 @@
               "status": "review",
               "interval_days": 64,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.803
@@ -2239,11 +2361,12 @@
               "mnemonic": "새 — the bird 'says' (새 ~ 'say') tweet. Also means 'new'.",
               "similar": "",
               "status": "review",
-              "interval_days": 22,
+              "interval_days": 61,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.603
+              "health": 0.794
             },
             {
               "term": "풍경",
@@ -2254,11 +2377,12 @@
               "mnemonic": "풍경 — 'wind scene' (풍 風 + 경 景): the view the wind blows through. What do you think about the poo gung scenery&nbsp;",
               "similar": "경치",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 9,
               "lapses": 2,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.443
             }
           ]
         }
@@ -2274,7 +2398,7 @@
           "name": "Core Verbs",
           "name_native": "동사",
           "size": 16,
-          "health": 0.495,
+          "health": 0.493,
           "words": [
             {
               "term": "되다",
@@ -2286,7 +2410,8 @@
               "similar": "변하다",
               "status": "review",
               "interval_days": 7,
-              "lapses": 0,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
               "health": 0.4
@@ -2300,11 +2425,12 @@
               "mnemonic": "'ju' like juice — give me some.",
               "similar": "드리다",
               "status": "review",
-              "interval_days": 8,
-              "lapses": 0,
+              "interval_days": 5,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.345
             },
             {
               "term": "쓰다",
@@ -2317,6 +2443,7 @@
               "status": "review",
               "interval_days": 32,
               "lapses": 1,
+              "last_lapse": "2026-10-14",
               "leech": false,
               "suspended": false,
               "health": 0.673
@@ -2329,12 +2456,13 @@
               "example_en": "I will gather money with friends.",
               "mnemonic": "",
               "similar": "모이다, 모임",
-              "status": "new",
-              "interval_days": 0,
-              "lapses": 0,
+              "status": "review",
+              "interval_days": 6,
+              "lapses": 1,
+              "last_lapse": "2026-12-01",
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.374
             },
             {
               "term": "필요하다",
@@ -2347,6 +2475,7 @@
               "status": "review",
               "interval_days": 44,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.732
@@ -2362,6 +2491,7 @@
               "status": "review",
               "interval_days": 31,
               "lapses": 1,
+              "last_lapse": "2026-10-07",
               "leech": false,
               "suspended": false,
               "health": 0.667
@@ -2372,14 +2502,15 @@
               "base_form": "",
               "example": "저는 매일 아침에 얼굴에 크림을 바릅니다.",
               "example_en": "I apply cream to my face every morning.",
-              "mnemonic": "'bar' of lotion — spread it on (before the run).",
+              "mnemonic": "The people in Peru need to spread lotion",
               "similar": "칠하다",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 41,
               "lapses": 0,
-              "leech": true,
-              "suspended": true,
-              "health": 0.423
+              "last_lapse": "2026-11-20",
+              "leech": false,
+              "suspended": false,
+              "health": 0.719
             },
             {
               "term": "떠지다",
@@ -2391,7 +2522,8 @@
               "similar": "",
               "status": "review",
               "interval_days": 6,
-              "lapses": 0,
+              "lapses": 1,
+              "last_lapse": "2026-11-29",
               "leech": false,
               "suspended": false,
               "health": 0.374
@@ -2405,11 +2537,12 @@
               "mnemonic": "'bul' like blow — the wind blows.",
               "similar": "",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 11,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.478
             },
             {
               "term": "쉬다",
@@ -2420,11 +2553,12 @@
               "mnemonic": "'swi' like sweet — a sweet rest.",
               "similar": "휴식하다",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 35,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.689
             },
             {
               "term": "생각하다",
@@ -2437,6 +2571,7 @@
               "status": "review",
               "interval_days": 58,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.784
@@ -2450,11 +2585,12 @@
               "mnemonic": "'si-do' — 'see-do' — try it and see, just do.",
               "similar": "해 보다",
               "status": "review",
-              "interval_days": 5,
-              "lapses": 0,
+              "interval_days": 4,
+              "lapses": 1,
+              "last_lapse": "2026-11-29",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.31
             },
             {
               "term": "찾다",
@@ -2465,11 +2601,12 @@
               "mnemonic": "'chat-da' — 'chat' — find someone to chat with.",
               "similar": "검색하다",
               "status": "review",
-              "interval_days": 5,
-              "lapses": 0,
+              "interval_days": 2,
+              "lapses": 3,
+              "last_lapse": "2026-12-03",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.211
             },
             {
               "term": "켜다",
@@ -2480,41 +2617,44 @@
               "mnemonic": "'kyeo' like 'key' — turn the key, turn it on.",
               "similar": "끄다",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 26,
               "lapses": 0,
+              "last_lapse": "2026-11-14",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.634
             },
             {
               "term": "듣다",
-              "meaning": "to listen, hear",
+              "meaning": "listen to",
               "base_form": "",
-              "example": "아침에 라디오를 들으면서 계란을 먹었어요.",
-              "example_en": "I listened to the radio while eating eggs in the morning.",
-              "mnemonic": "'deut-da' — 'deut' like 'deaf' — the opposite, to listen.",
-              "similar": "",
-              "status": "review",
-              "interval_days": 56,
+              "example": "음악을 들어요.",
+              "example_en": "I listen to music.",
+              "mnemonic": "",
+              "similar": "들리다, 경청하다",
+              "status": "learning",
+              "interval_days": 0,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.778
+              "health": 0.1
             },
             {
               "term": "보다",
-              "meaning": "to watch, see",
+              "meaning": "than (comparison)",
               "base_form": "",
-              "example": "어제 친구랑 같이 영화를 봤어요.",
-              "example_en": "I watched a movie with my friend yesterday.",
-              "mnemonic": "'bo' like 'bore' — watch till you're bored.",
+              "example": "오빠는 나보다 키가 커요.",
+              "example_en": "My brother is taller than me.",
+              "mnemonic": "'bo-da' — BO (more) DAta than before",
               "similar": "",
               "status": "review",
-              "interval_days": 64,
+              "interval_days": 7,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.803
+              "health": 0.4
             }
           ]
         },
@@ -2523,7 +2663,7 @@
           "name": "Descriptions",
           "name_native": "형용사",
           "size": 10,
-          "health": 0.492,
+          "health": 0.579,
           "words": [
             {
               "term": "크다",
@@ -2536,6 +2676,7 @@
               "status": "review",
               "interval_days": 32,
               "lapses": 1,
+              "last_lapse": "2026-10-26",
               "leech": false,
               "suspended": false,
               "health": 0.673
@@ -2549,11 +2690,12 @@
               "mnemonic": "'jak' — a tiny 'jack', small.",
               "similar": "크다",
               "status": "review",
-              "interval_days": 6,
-              "lapses": 1,
+              "interval_days": 4,
+              "lapses": 2,
+              "last_lapse": "2026-11-29",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.31
             },
             {
               "term": "느리다",
@@ -2566,6 +2708,7 @@
               "status": "review",
               "interval_days": 62,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.797
@@ -2579,11 +2722,12 @@
               "mnemonic": "dayang there are so many various diverse things here",
               "similar": "여러",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 0,
+              "interval_days": 4,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.31
             },
             {
               "term": "선택",
@@ -2594,11 +2738,12 @@
               "mnemonic": "'seon-taek' — the pick you choose.",
               "similar": "고르다",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 37,
               "lapses": 0,
+              "last_lapse": "2026-11-18",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.7
             },
             {
               "term": "문화",
@@ -2611,6 +2756,7 @@
               "status": "review",
               "interval_days": 26,
               "lapses": 0,
+              "last_lapse": "2026-11-01",
               "leech": false,
               "suspended": false,
               "health": 0.634
@@ -2626,6 +2772,7 @@
               "status": "review",
               "interval_days": 57,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.781
@@ -2639,11 +2786,12 @@
               "mnemonic": "'ji-ru' like 'jeer' — boring things make you jeer.",
               "similar": "재미없다",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 28,
               "lapses": 0,
+              "last_lapse": "2026-10-18",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.648
             },
             {
               "term": "부지런하다",
@@ -2654,11 +2802,12 @@
               "mnemonic": "boo-jee-run — boo-jee runs every morning, diligent.",
               "similar": "성실하다",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 7,
               "lapses": 1,
+              "last_lapse": "2026-11-15",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.4
             },
             {
               "term": "쉽다",
@@ -2669,11 +2818,12 @@
               "mnemonic": "ship-da — easy as shipping it.",
               "similar": "간단하다",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 15,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.533
             }
           ]
         }
@@ -2688,8 +2838,8 @@
           "id": "unmapped",
           "name": "Not yet placed",
           "name_native": "미분류",
-          "size": 119,
-          "health": 0.39,
+          "size": 153,
+          "health": 0.453,
           "words": [
             {
               "term": "가구",
@@ -2702,6 +2852,7 @@
               "status": "review",
               "interval_days": 101,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.89
@@ -2717,9 +2868,58 @@
               "status": "review",
               "interval_days": 44,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.732
+            },
+            {
+              "term": "가리키다",
+              "meaning": "points to",
+              "base_form": "",
+              "example": "선생님이 칠판을 가리켰어요.",
+              "example_en": "The teacher pointed to the blackboard.",
+              "mnemonic": "",
+              "similar": "지시하다, 가르치다",
+              "status": "review",
+              "interval_days": 7,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.4
+            },
+            {
+              "term": "가수",
+              "meaning": "singer",
+              "base_form": "",
+              "example": "제 최애 가수는 노래를 잘 불러요.",
+              "example_en": "My favorite singer sings well.",
+              "mnemonic": "",
+              "similar": "가수, 가수",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
+            },
+            {
+              "term": "가장",
+              "meaning": "most",
+              "base_form": "",
+              "example": "이 포도가 가장 달콤해요.",
+              "example_en": "These grapes are the sweetest.",
+              "mnemonic": "",
+              "similar": "제일, 최고",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "가지",
@@ -2730,11 +2930,12 @@
               "mnemonic": "'ga-ji' — holding different types",
               "similar": "종류는, 유형은",
               "status": "review",
-              "interval_days": 7,
-              "lapses": 0,
+              "interval_days": 6,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.374
             },
             {
               "term": "간식",
@@ -2747,6 +2948,7 @@
               "status": "review",
               "interval_days": 51,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.76
@@ -2760,11 +2962,12 @@
               "mnemonic": "",
               "similar": "검정색, 흰색",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 12,
               "lapses": 2,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.493
             },
             {
               "term": "감기",
@@ -2777,6 +2980,7 @@
               "status": "review",
               "interval_days": 15,
               "lapses": 1,
+              "last_lapse": "2026-11-07",
               "leech": false,
               "suspended": false,
               "health": 0.533
@@ -2790,11 +2994,12 @@
               "mnemonic": "",
               "similar": "비슷하다, 유사하다",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 16,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.545
             },
             {
               "term": "거리",
@@ -2806,7 +3011,8 @@
               "similar": "길이, 간격",
               "status": "review",
               "interval_days": 5,
-              "lapses": 0,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
               "health": 0.345
@@ -2820,11 +3026,12 @@
               "mnemonic": "",
               "similar": "응접실, 주방",
               "status": "review",
-              "interval_days": 3,
+              "interval_days": 15,
               "lapses": 1,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.267
+              "health": 0.533
             },
             {
               "term": "것이다",
@@ -2834,12 +3041,13 @@
               "example_en": "It will rain tomorrow.",
               "mnemonic": "",
               "similar": "",
-              "status": "new",
-              "interval_days": 0,
-              "lapses": 0,
+              "status": "review",
+              "interval_days": 2,
+              "lapses": 2,
+              "last_lapse": "2026-12-02",
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.211
             },
             {
               "term": "결정하다",
@@ -2850,11 +3058,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 0,
+              "interval_days": 6,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.374
             },
             {
               "term": "계속",
@@ -2865,11 +3074,12 @@
               "mnemonic": "",
               "similar": "지속, 연속",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 7,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.4
             },
             {
               "term": "계속하다",
@@ -2880,11 +3090,12 @@
               "mnemonic": "",
               "similar": "지속하다, 연속하다",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 9,
               "lapses": 1,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.443
             },
             {
               "term": "계획표",
@@ -2895,11 +3106,28 @@
               "mnemonic": "",
               "similar": "일정표, 스케줄",
               "status": "review",
-              "interval_days": 12,
+              "interval_days": 37,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.493
+              "health": 0.7
+            },
+            {
+              "term": "고등학교",
+              "meaning": "high school",
+              "base_form": "",
+              "example": "고등학교에서 친구를 만났어요.",
+              "example_en": "I met a friend in high school.",
+              "mnemonic": "",
+              "similar": "중학교, 대학교",
+              "status": "review",
+              "interval_days": 7,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.4
             },
             {
               "term": "구하다",
@@ -2909,12 +3137,13 @@
               "example_en": "My friend saved a bird that fell into the water.",
               "mnemonic": "'goo ha' — save",
               "similar": "구출하다, 구조하다",
-              "status": "learning",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 2,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.1
+              "health": 0.211
             },
             {
               "term": "궁금하다",
@@ -2925,11 +3154,12 @@
               "mnemonic": "'goong gum' — curious",
               "similar": "호기심이 생기다, 알고 싶다",
               "status": "review",
-              "interval_days": 10,
+              "interval_days": 82,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.461
+              "health": 0.85
             },
             {
               "term": "그날",
@@ -2942,6 +3172,7 @@
               "status": "review",
               "interval_days": 17,
               "lapses": 1,
+              "last_lapse": "2026-11-08",
               "leech": false,
               "suspended": false,
               "health": 0.556
@@ -2957,6 +3188,7 @@
               "status": "review",
               "interval_days": 53,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.767
@@ -2970,11 +3202,12 @@
               "mnemonic": "",
               "similar": "찬스, 가능성",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 8,
               "lapses": 1,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.423
             },
             {
               "term": "길",
@@ -2987,6 +3220,7 @@
               "status": "review",
               "interval_days": 13,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.508
@@ -3001,7 +3235,8 @@
               "similar": "",
               "status": "review",
               "interval_days": 2,
-              "lapses": 2,
+              "lapses": 3,
+              "last_lapse": "2026-12-04",
               "leech": false,
               "suspended": false,
               "health": 0.211
@@ -3015,11 +3250,28 @@
               "mnemonic": "",
               "similar": "목재, 통나무",
               "status": "review",
-              "interval_days": 13,
+              "interval_days": 97,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.508
+              "health": 0.882
+            },
+            {
+              "term": "나이",
+              "meaning": "age",
+              "base_form": "",
+              "example": "할아버지의 나이가 어떻게 되세요?",
+              "example_en": "How old is your grandfather?",
+              "mnemonic": "'na-i' — NAy! I'm not telling my age!",
+              "similar": "연세, 살",
+              "status": "review",
+              "interval_days": 8,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.423
             },
             {
               "term": "낡다",
@@ -3030,11 +3282,12 @@
               "mnemonic": "",
               "similar": "오래됐다, 헤졌다",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 30,
               "lapses": 0,
+              "last_lapse": "2026-10-28",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.661
             },
             {
               "term": "눈 뜨다",
@@ -3047,6 +3300,7 @@
               "status": "review",
               "interval_days": 53,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.767
@@ -3062,6 +3316,7 @@
               "status": "review",
               "interval_days": 43,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.728
@@ -3077,6 +3332,7 @@
               "status": "review",
               "interval_days": 51,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.76
@@ -3090,11 +3346,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 9,
+              "interval_days": 34,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.443
+              "health": 0.684
             },
             {
               "term": "다녀오다",
@@ -3104,12 +3361,13 @@
               "example_en": "Yesterday I went to the market with my friend and came back.",
               "mnemonic": "",
               "similar": "돌아오다, 가다",
-              "status": "learning",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 5,
               "lapses": 0,
+              "last_lapse": "2026-11-18",
               "leech": false,
               "suspended": false,
-              "health": 0.1
+              "health": 0.345
             },
             {
               "term": "다른",
@@ -3120,11 +3378,28 @@
               "mnemonic": "",
               "similar": "별의, 추가의",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 37,
               "lapses": 0,
+              "last_lapse": "2026-11-18",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.7
+            },
+            {
+              "term": "다정하다",
+              "meaning": "affectionate",
+              "base_form": "",
+              "example": "우리 강아지는 정말 다정해요.",
+              "example_en": "Our dog is very affectionate.",
+              "mnemonic": "'da-jung' — DA dog JUNGles you with love",
+              "similar": "친절하다, 상냥하다",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "달달하다",
@@ -3135,11 +3410,12 @@
               "mnemonic": "",
               "similar": "달콤하다, 단맛",
               "status": "review",
-              "interval_days": 11,
-              "lapses": 1,
+              "interval_days": 2,
+              "lapses": 2,
+              "last_lapse": "2026-12-04",
               "leech": false,
               "suspended": false,
-              "health": 0.478
+              "health": 0.211
             },
             {
               "term": "답답하다",
@@ -3150,11 +3426,28 @@
               "mnemonic": "",
               "similar": "짜증나다, 불편하다",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 10,
               "lapses": 1,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.461
+            },
+            {
+              "term": "당시",
+              "meaning": "at that time",
+              "base_form": "",
+              "example": "작년에 그 영화를 봤을 때 당시 날씨가 흐렸어요.",
+              "example_en": "When I watched that movie last year, the weather was cloudy at that time.",
+              "mnemonic": "",
+              "similar": "그때, 그 시절",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "대신",
@@ -3165,11 +3458,12 @@
               "mnemonic": "'dae-sin' — 'big sin' to NOT do it, so do this instead",
               "similar": "대체로, 바꿔서",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 36,
               "lapses": 0,
+              "last_lapse": "2026-11-08",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.695
             },
             {
               "term": "대학생",
@@ -3182,6 +3476,7 @@
               "status": "review",
               "interval_days": 27,
               "lapses": 1,
+              "last_lapse": "2026-11-13",
               "leech": false,
               "suspended": false,
               "health": 0.641
@@ -3195,11 +3490,12 @@
               "mnemonic": "'do young' — on the way",
               "similar": "중간, 과정",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 3,
               "lapses": 2,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.267
             },
             {
               "term": "돌아오다",
@@ -3210,11 +3506,12 @@
               "mnemonic": "",
               "similar": "들어오다, 복귀하다",
               "status": "review",
-              "interval_days": 7,
-              "lapses": 0,
+              "interval_days": 5,
+              "lapses": 2,
+              "last_lapse": "2026-11-29",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.345
             },
             {
               "term": "동기",
@@ -3225,11 +3522,12 @@
               "mnemonic": "",
               "similar": "친구, 동창",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 33,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.678
             },
             {
               "term": "동네",
@@ -3240,11 +3538,12 @@
               "mnemonic": "",
               "similar": "마을, 지역",
               "status": "review",
-              "interval_days": 11,
+              "interval_days": 19,
               "lapses": 1,
+              "last_lapse": "2026-11-08",
               "leech": false,
               "suspended": false,
-              "health": 0.478
+              "health": 0.576
             },
             {
               "term": "두통",
@@ -3255,11 +3554,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 35,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.689
             },
             {
               "term": "또한",
@@ -3270,11 +3570,44 @@
               "mnemonic": "'toe-han' — adding another point",
               "similar": "더불어, 역시",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 0,
+              "interval_days": 4,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.31
+            },
+            {
+              "term": "똑같다",
+              "meaning": "same",
+              "base_form": "",
+              "example": "우리 옷이 똑같아요.",
+              "example_en": "Our clothes are the same.",
+              "mnemonic": "",
+              "similar": "같다, 동일하다",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
+            },
+            {
+              "term": "똑똑하다",
+              "meaning": "is smart",
+              "base_form": "",
+              "example": "그 강아지는 정말 똑똑해요.",
+              "example_en": "That dog is really smart.",
+              "mnemonic": "",
+              "similar": "영리하다, 지능적이다",
+              "status": "review",
+              "interval_days": 8,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.423
             },
             {
               "term": "마음먹다",
@@ -3285,11 +3618,12 @@
               "mnemonic": "'ma-eum' — 'mind' + 'meok-' — 'eats' a decision",
               "similar": "결정하다, 정하다",
               "status": "review",
-              "interval_days": 8,
-              "lapses": 0,
+              "interval_days": 5,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.345
             },
             {
               "term": "마지막",
@@ -3299,12 +3633,45 @@
               "example_en": "I ate candy finally.",
               "mnemonic": "",
               "similar": "끝, 최후",
-              "status": "new",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 6,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.374
+            },
+            {
+              "term": "멀다",
+              "meaning": "far",
+              "base_form": "",
+              "example": "우리 집에서 시장까지 멀어요.",
+              "example_en": "The market is far from our house.",
+              "mnemonic": "",
+              "similar": "먼, 떨어진",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
+            },
+            {
+              "term": "멀리",
+              "meaning": "far",
+              "base_form": "",
+              "example": "학교는 집에서 멀리 있어요.",
+              "example_en": "The school is far from home.",
+              "mnemonic": "",
+              "similar": "먼, 거리",
+              "status": "review",
+              "interval_days": 8,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.423
             },
             {
               "term": "몇",
@@ -3315,11 +3682,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 11,
               "lapses": 0,
+              "last_lapse": "2026-11-06",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.478
             },
             {
               "term": "목록",
@@ -3330,11 +3698,12 @@
               "mnemonic": "'mok-rok' — catalog of items",
               "similar": "리스트를, 명단을",
               "status": "review",
-              "interval_days": 12,
+              "interval_days": 22,
               "lapses": 1,
+              "last_lapse": "2026-10-29",
               "leech": false,
               "suspended": false,
-              "health": 0.493
+              "health": 0.603
             },
             {
               "term": "몸",
@@ -3345,11 +3714,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 34,
               "lapses": 0,
+              "last_lapse": "2026-11-10",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.684
             },
             {
               "term": "몸이 좋지 않다",
@@ -3362,6 +3732,7 @@
               "status": "review",
               "interval_days": 18,
               "lapses": 1,
+              "last_lapse": "2026-11-01",
               "leech": false,
               "suspended": false,
               "health": 0.566
@@ -3375,11 +3746,12 @@
               "mnemonic": "",
               "similar": "변하다, 교체되다",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 8,
               "lapses": 0,
+              "last_lapse": "2026-11-18",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.423
             },
             {
               "term": "바쁘다",
@@ -3392,6 +3764,7 @@
               "status": "review",
               "interval_days": 93,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.874
@@ -3405,11 +3778,28 @@
               "mnemonic": "",
               "similar": "치마, 반바지",
               "status": "review",
-              "interval_days": 13,
+              "interval_days": 56,
               "lapses": 1,
+              "last_lapse": "2026-11-07",
               "leech": false,
               "suspended": false,
-              "health": 0.508
+              "health": 0.778
+            },
+            {
+              "term": "밤",
+              "meaning": "night",
+              "base_form": "",
+              "example": "밤에 별을 봐요.",
+              "example_en": "I look at the stars at night.",
+              "mnemonic": "",
+              "similar": "저녁, 새벽",
+              "status": "review",
+              "interval_days": 7,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.4
             },
             {
               "term": "방",
@@ -3419,12 +3809,13 @@
               "example_en": "The room is too hot.",
               "mnemonic": "",
               "similar": "침실, 거실",
-              "status": "new",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 33,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.678
             },
             {
               "term": "방금",
@@ -3437,9 +3828,26 @@
               "status": "review",
               "interval_days": 25,
               "lapses": 0,
+              "last_lapse": "2026-11-08",
               "leech": false,
               "suspended": false,
               "health": 0.627
+            },
+            {
+              "term": "배우",
+              "meaning": "actor",
+              "base_form": "",
+              "example": "그 배우는 영화를 많이 해요.",
+              "example_en": "That actor does a lot of movies.",
+              "mnemonic": "",
+              "similar": "연기자, 탤런트",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "번개",
@@ -3450,11 +3858,12 @@
               "mnemonic": "",
               "similar": "천둥, 번개불",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 8,
               "lapses": 1,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.423
             },
             {
               "term": "벽장",
@@ -3464,12 +3873,13 @@
               "example_en": "I put the clothes in the closet.",
               "mnemonic": "",
               "similar": "옷장, 서랍",
-              "status": "new",
-              "interval_days": 0,
-              "lapses": 0,
+              "status": "review",
+              "interval_days": 2,
+              "lapses": 2,
+              "last_lapse": "2026-12-02",
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.211
             },
             {
               "term": "별로",
@@ -3480,11 +3890,12 @@
               "mnemonic": "",
               "similar": "그다지, 크게",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 14,
               "lapses": 1,
+              "last_lapse": "2026-11-08",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.521
             },
             {
               "term": "병원",
@@ -3495,11 +3906,12 @@
               "mnemonic": "'byeong-won' — place for the unwell",
               "similar": "의원에, 클리닉에",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 34,
               "lapses": 0,
+              "last_lapse": "2026-11-06",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.684
             },
             {
               "term": "보내다",
@@ -3510,11 +3922,12 @@
               "mnemonic": "",
               "similar": "지내다, 경험하다",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 0,
+              "interval_days": 7,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.4
             },
             {
               "term": "복숭아",
@@ -3525,11 +3938,12 @@
               "mnemonic": "",
               "similar": "사과, 배",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 16,
               "lapses": 1,
+              "last_lapse": "2026-11-08",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.545
             },
             {
               "term": "부인",
@@ -3539,12 +3953,13 @@
               "example_en": "I had lunch with my wife.",
               "mnemonic": "",
               "similar": "아내, 마누라",
-              "status": "new",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 4,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.31
             },
             {
               "term": "불쌍하다",
@@ -3555,11 +3970,12 @@
               "mnemonic": "'bool ssang' — pitiful",
               "similar": "안쓰럽다, 가엾다",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 8,
               "lapses": 2,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.423
             },
             {
               "term": "빠지다",
@@ -3570,11 +3986,12 @@
               "mnemonic": "",
               "similar": "떨어지다, 미끄러지다",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 2,
+              "interval_days": 6,
+              "lapses": 3,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.374
             },
             {
               "term": "빨랫감",
@@ -3584,12 +4001,45 @@
               "example_en": "I put the laundry in the washing machine.",
               "mnemonic": "",
               "similar": "세탁물, 빨래",
-              "status": "new",
-              "interval_days": 0,
-              "lapses": 0,
+              "status": "review",
+              "interval_days": 1,
+              "lapses": 2,
+              "last_lapse": "2026-12-04",
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.133
+            },
+            {
+              "term": "사무실",
+              "meaning": "office",
+              "base_form": "",
+              "example": "사무실에 가서 책상을 정리했어요.",
+              "example_en": "I went to the office and organized the desk.",
+              "mnemonic": "",
+              "similar": "회사, 직장",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
+            },
+            {
+              "term": "사촌",
+              "meaning": "cousin",
+              "base_form": "",
+              "example": "여름에 사촌들과 놀러 갈 거예요.",
+              "example_en": "I'll go play with my cousins in summer.",
+              "mnemonic": "'sa-chon' — SAy CHONg! to cousins",
+              "similar": "친척, 형제",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "살다",
@@ -3602,9 +4052,42 @@
               "status": "review",
               "interval_days": 23,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.611
+            },
+            {
+              "term": "상당히",
+              "meaning": "quite",
+              "base_form": "",
+              "example": "오늘은 상당히 바빠요.",
+              "example_en": "I am quite busy today.",
+              "mnemonic": "",
+              "similar": "매우, 꽤",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
+            },
+            {
+              "term": "상사",
+              "meaning": "boss",
+              "base_form": "",
+              "example": "상사와 점심을 먹었어요.",
+              "example_en": "I had lunch with the boss.",
+              "mnemonic": "",
+              "similar": "사장, 선생님",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "생일",
@@ -3617,6 +4100,7 @@
               "status": "review",
               "interval_days": 51,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.76
@@ -3630,11 +4114,12 @@
               "mnemonic": "",
               "similar": "인생, 일상",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 25,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.627
             },
             {
               "term": "설명하다",
@@ -3645,11 +4130,12 @@
               "mnemonic": "'sul-myung' — clear description",
               "similar": "이야기합니다, 말합니다",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 7,
               "lapses": 2,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.4
             },
             {
               "term": "세탁기",
@@ -3659,12 +4145,13 @@
               "example_en": "Mom puts clothes in the washing machine.",
               "mnemonic": "",
               "similar": "빨래, 건조기",
-              "status": "new",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 8,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.423
             },
             {
               "term": "수업",
@@ -3675,11 +4162,12 @@
               "mnemonic": "",
               "similar": "강의, 교실",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 28,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.648
             },
             {
               "term": "숙제",
@@ -3689,12 +4177,13 @@
               "example_en": "I finished all my homework.",
               "mnemonic": "",
               "similar": "과제, 공부",
-              "status": "new",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 4,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.31
             },
             {
               "term": "시간 정도 시간을",
@@ -3707,6 +4196,7 @@
               "status": "review",
               "interval_days": 107,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.901
@@ -3722,6 +4212,7 @@
               "status": "review",
               "interval_days": 50,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.756
@@ -3735,11 +4226,12 @@
               "mnemonic": "'she jak' — begins",
               "similar": "시작하다, 개시하다",
               "status": "review",
-              "interval_days": 10,
+              "interval_days": 81,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.461
+              "health": 0.848
             },
             {
               "term": "시험",
@@ -3750,11 +4242,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 16,
+              "interval_days": 71,
               "lapses": 1,
+              "last_lapse": "2026-11-01",
               "leech": false,
               "suspended": false,
-              "health": 0.545
+              "health": 0.823
             },
             {
               "term": "아들",
@@ -3764,12 +4257,13 @@
               "example_en": "My son went to school.",
               "mnemonic": "",
               "similar": "딸, 자식",
-              "status": "new",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 7,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.4
             },
             {
               "term": "아래쪽",
@@ -3782,9 +4276,58 @@
               "status": "review",
               "interval_days": 13,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.508
+            },
+            {
+              "term": "애완동물",
+              "meaning": "pet",
+              "base_form": "",
+              "example": "애완동물 가게에 강아지가 있어요.",
+              "example_en": "There is a dog at the pet store.",
+              "mnemonic": "",
+              "similar": "반려동물, 동물",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
+            },
+            {
+              "term": "어리다",
+              "meaning": "is young",
+              "base_form": "",
+              "example": "동생은 나보다 어려요.",
+              "example_en": "My younger sibling is younger than me.",
+              "mnemonic": "",
+              "similar": "젊다, 어린",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
+            },
+            {
+              "term": "언젠가",
+              "meaning": "someday",
+              "base_form": "",
+              "example": "언젠가 한국에 가고 싶어요.",
+              "example_en": "I want to go to Korea someday.",
+              "mnemonic": "",
+              "similar": "나중에, 미래에",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "얻다",
@@ -3797,9 +4340,26 @@
               "status": "review",
               "interval_days": 20,
               "lapses": 1,
+              "last_lapse": "2026-10-31",
               "leech": false,
               "suspended": false,
               "health": 0.586
+            },
+            {
+              "term": "여동생",
+              "meaning": "younger sister",
+              "base_form": "",
+              "example": "여동생과 같이 영화를 봤어요.",
+              "example_en": "I watched a movie with my younger sister.",
+              "mnemonic": "'yeo-dong' — YEO! (Hey!) DONG (like 동생) is my sis",
+              "similar": "동생, 누나",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "여행",
@@ -3810,11 +4370,12 @@
               "mnemonic": "",
               "similar": "여정, 관광",
               "status": "review",
-              "interval_days": 6,
+              "interval_days": 22,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.603
             },
             {
               "term": "역시",
@@ -3825,11 +4386,12 @@
               "mnemonic": "",
               "similar": "과연, 역시나",
               "status": "review",
-              "interval_days": 10,
+              "interval_days": 15,
               "lapses": 1,
+              "last_lapse": "2026-11-14",
               "leech": false,
               "suspended": false,
-              "health": 0.461
+              "health": 0.533
             },
             {
               "term": "오랜만",
@@ -3840,11 +4402,12 @@
               "mnemonic": "",
               "similar": "오래간만, 오래",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 0,
+              "interval_days": 6,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.374
             },
             {
               "term": "올라가다",
@@ -3855,11 +4418,12 @@
               "mnemonic": "",
               "similar": "오르다, 상승하다",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 13,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.508
             },
             {
               "term": "옷장",
@@ -3872,6 +4436,7 @@
               "status": "review",
               "interval_days": 51,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.76
@@ -3887,6 +4452,7 @@
               "status": "review",
               "interval_days": 22,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.603
@@ -3900,11 +4466,44 @@
               "mnemonic": "",
               "similar": "먼저, 첫째로",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 29,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.654
+            },
+            {
+              "term": "월요일",
+              "meaning": "Monday",
+              "base_form": "",
+              "example": "월요일에 학교에 가요.",
+              "example_en": "I go to school on Monday.",
+              "mnemonic": "",
+              "similar": "화요일, 수요일",
+              "status": "review",
+              "interval_days": 7,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.4
+            },
+            {
+              "term": "유명하다",
+              "meaning": "be famous",
+              "base_form": "",
+              "example": "그 배우는 매우 유명해요.",
+              "example_en": "That actor is very famous.",
+              "mnemonic": "",
+              "similar": "인기 있다, 알려지다",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "의사",
@@ -3917,6 +4516,7 @@
               "status": "review",
               "interval_days": 50,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.756
@@ -3930,11 +4530,44 @@
               "mnemonic": "",
               "similar": "가다, 옮기다",
               "status": "review",
-              "interval_days": 2,
+              "interval_days": 8,
               "lapses": 2,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.423
+            },
+            {
+              "term": "이미",
+              "meaning": "already",
+              "base_form": "",
+              "example": "저는 이미 저녁을 먹었어요.",
+              "example_en": "I already ate dinner.",
+              "mnemonic": "",
+              "similar": "벌써, 이전에",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
+            },
+            {
+              "term": "이번",
+              "meaning": "this time",
+              "base_form": "",
+              "example": "이번 주말에 여행 가요.",
+              "example_en": "I'm going on a trip this weekend.",
+              "mnemonic": "",
+              "similar": "이번주, 이번달",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "이불",
@@ -3947,6 +4580,7 @@
               "status": "review",
               "interval_days": 19,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.576
@@ -3960,11 +4594,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 28,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.648
             },
             {
               "term": "일",
@@ -3974,12 +4609,13 @@
               "example_en": "I have a lot of work today.",
               "mnemonic": "",
               "similar": "직장, 업무",
-              "status": "new",
-              "interval_days": 0,
-              "lapses": 0,
+              "status": "review",
+              "interval_days": 2,
+              "lapses": 1,
+              "last_lapse": "2026-12-03",
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.211
             },
             {
               "term": "일본",
@@ -3990,11 +4626,12 @@
               "mnemonic": "",
               "similar": "한국, 중국",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 35,
               "lapses": 0,
+              "last_lapse": "2026-11-15",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.689
             },
             {
               "term": "일요일",
@@ -4005,11 +4642,12 @@
               "mnemonic": "",
               "similar": "토요일, 월요일",
               "status": "review",
-              "interval_days": 9,
-              "lapses": 1,
+              "interval_days": 4,
+              "lapses": 2,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.443
+              "health": 0.31
             },
             {
               "term": "일정",
@@ -4020,11 +4658,12 @@
               "mnemonic": "",
               "similar": "스케줄, 계획",
               "status": "review",
-              "interval_days": 6,
-              "lapses": 0,
+              "interval_days": 1,
+              "lapses": 3,
+              "last_lapse": "2026-12-04",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.133
             },
             {
               "term": "잊다",
@@ -4035,11 +4674,12 @@
               "mnemonic": "'eet da' — forget",
               "similar": "망각하다, 까먹다",
               "status": "review",
-              "interval_days": 6,
-              "lapses": 0,
+              "interval_days": 3,
+              "lapses": 2,
+              "last_lapse": "2026-12-01",
               "leech": false,
               "suspended": false,
-              "health": 0.374
+              "health": 0.267
             },
             {
               "term": "자르다",
@@ -4050,26 +4690,28 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 2,
+              "interval_days": 6,
+              "lapses": 3,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.374
             },
             {
               "term": "자리",
-              "meaning": "place",
+              "meaning": "seat",
               "base_form": "",
-              "example": "영화관에서 좋은 자리를 찾아서 기뻤어요.",
-              "example_en": "I was happy to find a good seat at the movie theater.",
+              "example": "영화관에서 좋은 자리에 앉았어요.",
+              "example_en": "I sat in a good seat at the movie theater.",
               "mnemonic": "",
-              "similar": "장소, 위치",
+              "similar": "좌석, 의자",
               "status": "review",
-              "interval_days": 2,
-              "lapses": 1,
+              "interval_days": 7,
+              "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.211
+              "health": 0.4
             },
             {
               "term": "작년",
@@ -4080,11 +4722,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 28,
               "lapses": 0,
+              "last_lapse": "2026-11-14",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.648
             },
             {
               "term": "잘못",
@@ -4096,7 +4739,8 @@
               "similar": "실수, 오류",
               "status": "review",
               "interval_days": 2,
-              "lapses": 1,
+              "lapses": 3,
+              "last_lapse": "2026-12-03",
               "leech": false,
               "suspended": false,
               "health": 0.211
@@ -4109,12 +4753,13 @@
               "example_en": "My younger sibling likes toys.",
               "mnemonic": "",
               "similar": "인형, 자동차",
-              "status": "new",
-              "interval_days": 0,
-              "lapses": 0,
+              "status": "review",
+              "interval_days": 2,
+              "lapses": 3,
+              "last_lapse": "2026-12-03",
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.211
             },
             {
               "term": "재채기",
@@ -4127,6 +4772,7 @@
               "status": "review",
               "interval_days": 27,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.641
@@ -4140,11 +4786,28 @@
               "mnemonic": "",
               "similar": "쓰다, 기록하다",
               "status": "review",
-              "interval_days": 8,
-              "lapses": 1,
+              "interval_days": 5,
+              "lapses": 3,
+              "last_lapse": "2026-11-29",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.345
+            },
+            {
+              "term": "점원",
+              "meaning": "clerk",
+              "base_form": "",
+              "example": "점원이 친절하게 설명해요.",
+              "example_en": "The clerk explains kindly.",
+              "mnemonic": "",
+              "similar": "직원, 판매원",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "정리하다",
@@ -4154,12 +4817,29 @@
               "example_en": "I organized the room.",
               "mnemonic": "",
               "similar": "청소하다, 정돈하다",
-              "status": "new",
-              "interval_days": 0,
-              "lapses": 0,
+              "status": "review",
+              "interval_days": 2,
+              "lapses": 2,
+              "last_lapse": "2026-12-02",
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.211
+            },
+            {
+              "term": "제일",
+              "meaning": "most",
+              "base_form": "",
+              "example": "이 음식이 제일 맛있어요.",
+              "example_en": "This food is the most delicious.",
+              "mnemonic": "",
+              "similar": "가장, 최고",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "졸업하다",
@@ -4170,11 +4850,28 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 35,
               "lapses": 0,
+              "last_lapse": "2026-11-18",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.689
+            },
+            {
+              "term": "주로",
+              "meaning": "mainly",
+              "base_form": "",
+              "example": "저는 주로 오전에 등산을 해요.",
+              "example_en": "I mainly hike in the morning.",
+              "mnemonic": "",
+              "similar": "대부분, 보통",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "주말",
@@ -4187,6 +4884,7 @@
               "status": "review",
               "interval_days": 55,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.774
@@ -4200,11 +4898,12 @@
               "mnemonic": "",
               "similar": "저번주, 지난번",
               "status": "review",
-              "interval_days": 7,
-              "lapses": 1,
+              "interval_days": 4,
+              "lapses": 2,
+              "last_lapse": "2026-11-30",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.31
             },
             {
               "term": "지내다",
@@ -4215,11 +4914,28 @@
               "mnemonic": "",
               "similar": "살다, 생활하다",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 27,
               "lapses": 0,
+              "last_lapse": "2026-11-20",
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.641
+            },
+            {
+              "term": "질문",
+              "meaning": "question",
+              "base_form": "",
+              "example": "선생님께 질문이 있어요.",
+              "example_en": "I have a question for the teacher.",
+              "mnemonic": "'jil-moon' — Just Imagine Lots of MOON-shaped question marks",
+              "similar": "문의, 물음",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "짜다",
@@ -4229,12 +4945,13 @@
               "example_en": "I planned to go see a movie this weekend.",
               "mnemonic": "",
               "similar": "계획하다, 준비하다",
-              "status": "learning",
-              "interval_days": 0,
-              "lapses": 0,
+              "status": "review",
+              "interval_days": 3,
+              "lapses": 2,
+              "last_lapse": "2026-12-01",
               "leech": false,
               "suspended": false,
-              "health": 0.1
+              "health": 0.267
             },
             {
               "term": "찍다",
@@ -4245,11 +4962,12 @@
               "mnemonic": "",
               "similar": "촬영하다, 기록하다",
               "status": "review",
-              "interval_days": 11,
-              "lapses": 1,
+              "interval_days": 2,
+              "lapses": 2,
+              "last_lapse": "2026-12-04",
               "leech": false,
               "suspended": false,
-              "health": 0.478
+              "health": 0.211
             },
             {
               "term": "책상",
@@ -4259,12 +4977,13 @@
               "example_en": "There is a book on the desk.",
               "mnemonic": "",
               "similar": "",
-              "status": "new",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 8,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.423
             },
             {
               "term": "청소하다",
@@ -4274,12 +4993,13 @@
               "example_en": "I will clean the room today.",
               "mnemonic": "",
               "similar": "닦다, 정리하다",
-              "status": "new",
-              "interval_days": 0,
+              "status": "review",
+              "interval_days": 8,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.02
+              "health": 0.423
             },
             {
               "term": "초대하다",
@@ -4290,11 +5010,12 @@
               "mnemonic": "",
               "similar": "부르다, 청하다",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 29,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.654
             },
             {
               "term": "최근",
@@ -4305,11 +5026,12 @@
               "mnemonic": "",
               "similar": "요즘, 근래",
               "status": "review",
-              "interval_days": 10,
+              "interval_days": 30,
               "lapses": 1,
+              "last_lapse": "2026-11-08",
               "leech": false,
               "suspended": false,
-              "health": 0.461
+              "health": 0.661
             },
             {
               "term": "출근",
@@ -4320,11 +5042,28 @@
               "mnemonic": "",
               "similar": "퇴근, 근무",
               "status": "review",
-              "interval_days": 8,
+              "interval_days": 32,
               "lapses": 0,
+              "last_lapse": "2026-11-12",
               "leech": false,
               "suspended": false,
-              "health": 0.423
+              "health": 0.673
+            },
+            {
+              "term": "친척",
+              "meaning": "relatives",
+              "base_form": "",
+              "example": "명절에 친척들이 모여요.",
+              "example_en": "Relatives gather during holidays.",
+              "mnemonic": "'chin-cheok' — CHIN up! CHEOK (check) your relatives",
+              "similar": "가족, 사촌",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "토요일",
@@ -4335,11 +5074,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 3,
+              "interval_days": 14,
               "lapses": 1,
+              "last_lapse": "2026-11-23",
               "leech": false,
               "suspended": false,
-              "health": 0.267
+              "health": 0.521
             },
             {
               "term": "평생",
@@ -4350,11 +5090,28 @@
               "mnemonic": "'pyung saeng' — lifetime",
               "similar": "일생, 생애",
               "status": "review",
-              "interval_days": 4,
+              "interval_days": 14,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.31
+              "health": 0.521
+            },
+            {
+              "term": "표",
+              "meaning": "ticket",
+              "base_form": "",
+              "example": "콘서트 표를 두 장 샀어요.",
+              "example_en": "I bought two concert tickets.",
+              "mnemonic": "",
+              "similar": "티켓, 입장권",
+              "status": "review",
+              "interval_days": 8,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.423
             },
             {
               "term": "하루",
@@ -4367,9 +5124,26 @@
               "status": "review",
               "interval_days": 53,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.767
+            },
+            {
+              "term": "함께",
+              "meaning": "together",
+              "base_form": "",
+              "example": "친구와 함께 점심을 먹어요.",
+              "example_en": "I eat lunch with my friend.",
+              "mnemonic": "",
+              "similar": "같이, 동행하다",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "헤어지다",
@@ -4380,11 +5154,28 @@
               "mnemonic": "",
               "similar": "이별하다, 떠나다",
               "status": "review",
-              "interval_days": 7,
+              "interval_days": 35,
               "lapses": 0,
+              "last_lapse": "2026-11-09",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.689
+            },
+            {
+              "term": "형제",
+              "meaning": "sibling",
+              "base_form": "",
+              "example": "형제가 세 명 있어요.",
+              "example_en": "I have three siblings.",
+              "mnemonic": "'hyung-jae' — HYUNG (older bro) + JAE (younger) = siblings",
+              "similar": "자매, 동생",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "호랑이",
@@ -4395,11 +5186,12 @@
               "mnemonic": "'ho rang' — tiger",
               "similar": "범, 사자",
               "status": "review",
-              "interval_days": 5,
+              "interval_days": 13,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
-              "health": 0.345
+              "health": 0.508
             },
             {
               "term": "혹시",
@@ -4410,11 +5202,12 @@
               "mnemonic": "",
               "similar": "",
               "status": "review",
-              "interval_days": 9,
+              "interval_days": 23,
               "lapses": 1,
+              "last_lapse": "2026-11-02",
               "leech": false,
               "suspended": false,
-              "health": 0.443
+              "health": 0.611
             },
             {
               "term": "혼자",
@@ -4427,6 +5220,7 @@
               "status": "review",
               "interval_days": 51,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.76
@@ -4440,11 +5234,28 @@
               "mnemonic": "I gotta hug you just to check and confirm",
               "similar": "점검하다, 검토하다",
               "status": "review",
-              "interval_days": 7,
-              "lapses": 0,
+              "interval_days": 5,
+              "lapses": 1,
+              "last_lapse": "2026-11-28",
               "leech": false,
               "suspended": false,
-              "health": 0.4
+              "health": 0.345
+            },
+            {
+              "term": "회의",
+              "meaning": "the meeting",
+              "base_form": "",
+              "example": "오늘 회의가 있어요.",
+              "example_en": "There is a meeting today.",
+              "mnemonic": "",
+              "similar": "모임, 대화",
+              "status": "learning",
+              "interval_days": 0,
+              "lapses": 0,
+              "last_lapse": null,
+              "leech": false,
+              "suspended": false,
+              "health": 0.1
             },
             {
               "term": "후",
@@ -4455,11 +5266,12 @@
               "mnemonic": "",
               "similar": "다음에, 이후에",
               "status": "review",
-              "interval_days": 19,
+              "interval_days": 82,
               "lapses": 1,
+              "last_lapse": "2026-11-01",
               "leech": false,
               "suspended": false,
-              "health": 0.576
+              "health": 0.85
             },
             {
               "term": "휴가",
@@ -4472,6 +5284,7 @@
               "status": "review",
               "interval_days": 48,
               "lapses": 0,
+              "last_lapse": null,
               "leech": false,
               "suspended": false,
               "health": 0.749
