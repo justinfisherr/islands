@@ -25,7 +25,7 @@ from datetime import datetime, timedelta, timezone
 import psycopg2
 from psycopg2.extras import RealDictCursor
 
-WEEK_GOAL_DAYS = 4  # "shadow 4 of 7 days" in ~/Goals/Korean.md
+WEEK_GOAL_DAYS = 1  # "shadow once a week" — goal card set 2026-12-04, vault/Goals/Korean.md
 
 
 def get_url():
